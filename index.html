@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setha Imene, PhD — Arabic &amp; Multilingual NLP Researcher · CERIST</title>
+  <meta name="description" content="Academic portfolio of Setha Imene (Imene Setha), PhD researcher in Arabic and Multilingual Natural Language Processing at CERIST, Algiers, Algeria. Bilingual terminology alignment, contextualized embeddings, and plagiarism detection.">
+  <meta property="og:title" content="Setha Imene, PhD — NLP Research Portfolio">
+  <meta property="og:description" content="Publications, interactive alignment benchmarks, system architectures, and research interfaces by Setha Imene (CERIST, Algiers).">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230F5C4D'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='28' fill='%23FAF8F4'%3EIS%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Setha Imene Home">
+        <span class="brand-monogram" aria-hidden="true">IS</span>
+        <span>Setha Imene <span class="brand-sub">· PhD Researcher</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#works">Works &amp; Interfaces</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#publications">Publications</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">CERIST · Algiers, Algeria</p>
+            <h1>Setha Imene</h1>
+            <p class="hero-subtitle">PhD Researcher in Arabic &amp; Multilingual Natural Language Processing</p>
+            <p class="hero-bio">
+              Researcher at the <strong>Research Center on Scientific and Technical Information (CERIST)</strong>
+              within Hassina Aliane's Lab, specializing in <strong>Arabic–French bilingual terminology extraction and alignment</strong>,
+              contextualized embeddings (ELMo, mBERT, MiniLM), and semantic plagiarism detection. Also serving as Editorial Secretary of the <strong>RIST</strong> scientific journal.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#publications" class="btn btn-primary">
+                Explore Publications
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </a>
+              <a href="#works" class="btn btn-secondary">Works &amp; Interfaces</a>
+              <button type="button" class="btn btn-ghost" id="heroCopyEmail" data-copy="isetha@cerist.dz">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                isetha@cerist.dz
+              </button>
+            </div>
+
+            <div class="profile-links" aria-label="Academic profiles">
+              <a href="https://orcid.org/0000-0001-7555-5949" target="_blank" rel="noopener noreferrer">
+                ORCID
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <a href="https://scholar.google.com/citations?user=L1bs4WXZVgcC&hl=fr" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <a href="https://www.researchgate.net/profile/Setha-Imene" target="_blank" rel="noopener noreferrer">
+                ResearchGate
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <a href="https://aclanthology.org/people/imene-setha/unverified/" target="_blank" rel="noopener noreferrer">
+                ACL Anthology
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <a href="https://dblp.org/rec/conf/icaase/SethaA22" target="_blank" rel="noopener noreferrer">
+                DBLP
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-figure reveal">
+            <div class="hero-figure-frame">
+              <img src="assets/hero-nlp-editorial.jpg" alt="Editorial illustration of Arabic and French semantic vector embeddings converging across an Algerian geometric lattice manifold">
+            </div>
+            <figcaption>
+              <strong>Cross-Lingual Semantic Manifold</strong>
+              <span>Arabic ↔ French · Cultural Heritage NLP</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="highlights-strip reveal" aria-label="Verified research metrics">
+          <div class="stat-item">
+            <span class="stat-value">5 + 1</span>
+            <span class="stat-label">Peer-reviewed works &amp; Master's thesis</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">57,500</span>
+            <span class="stat-label">Arabic–French cultural terms corpus</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">84.0%</span>
+            <span class="stat-label">Peak alignment precision (mBERT)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">741+</span>
+            <span class="stat-label">Reads on ResearchGate</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">15+</span>
+            <span class="stat-label">Citations on Google Scholar</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Focus -->
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Research Focus</p>
+            <h2 class="section-title">Bridging languages, heritage &amp; semantic representation</h2>
+            <p class="section-desc">My work investigates how distributional and contextual neural models represent low-resource Arabic and bilingual domain terminology — from comparable Wikipedia corpora to academic integrity tools.</p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar reveal">
+            <span class="pillar-num">01 / ALIGNMENT</span>
+            <h3>Bilingual Terminology Alignment</h3>
+            <p>Mapping Arabic and French single- and multi-word terms from comparable corpora in the Algerian cultural heritage domain using contextualized embeddings and cross-lingual Transformers.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">mBERT</span>
+              <span class="tag tag-accent">All-MiniLM-L6</span>
+              <span class="tag">ELMo</span>
+              <span class="tag">Seq2Seq</span>
+              <span class="tag">FastText</span>
+            </div>
+          </article>
+
+          <article class="pillar reveal">
+            <span class="pillar-num">02 / EXTRACTION</span>
+            <h3>Unsupervised Semantic Extraction</h3>
+            <p>Building bilingual terminological resources without parallel data via COALS (Correlated Occurrence Analogue to Lexical Semantics) co-occurrence spaces and curated domain seed lexicons.</p>
+            <div class="tag-row">
+              <span class="tag tag-clay">COALS</span>
+              <span class="tag">Comparable Corpora</span>
+              <span class="tag">Arabic–French</span>
+              <span class="tag">Term Banks</span>
+            </div>
+          </article>
+
+          <article class="pillar reveal">
+            <span class="pillar-num">03 / SIMILARITY</span>
+            <h3>Arabic Plagiarism Detection</h3>
+            <p>Designing conceptual similarity systems for Arabic academic documents that detect paraphrasing and obfuscation using Latent Semantic Analysis, Arabic WordNet, and Doc2Vec paragraph vectors.</p>
+            <div class="tag-row">
+              <span class="tag tag-accent">LSA</span>
+              <span class="tag">Doc2Vec</span>
+              <span class="tag">Arabic WordNet</span>
+              <span class="tag">STS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works & Interfaces Gallery -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Visual Showcase</p>
+            <h2 class="section-title">Works, Architectures &amp; Interfaces</h2>
+            <p class="section-desc">Interactive gallery of system designs, semantic space visualizations, and research workbench interfaces. Click any figure to open the fullscreen lightbox viewer.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter works">
+            <button class="filter-btn active" type="button" data-work-filter="all">All</button>
+            <button class="filter-btn" type="button" data-work-filter="interface">Interfaces</button>
+            <button class="filter-btn" type="button" data-work-filter="corpus">Corpus &amp; Data</button>
+            <button class="filter-btn" type="button" data-work-filter="architecture">Architecture</button>
+          </div>
+        </div>
+
+        <div class="source-note reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span><strong>Note on visual assets:</strong> These crisp mockups and architecture visuals are illustrative previews reconstructed from Setha Imene's published papers (ConTeNTS 2023, Springer ICETIS 2022, LSA 2018, and ICAASE 2022). Original screenshots and portrait photos from your Google Doc can be dropped directly into <code>assets/</code> to replace them in one step.</span>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <article class="work-card reveal" data-category="interface" data-index="0">
+            <button type="button" class="work-thumb" data-open-lightbox="0" aria-label="Inspect CERIST Terminology Aligner Workbench">
+              <img src="assets/work-bta-interface.jpg" alt="Illustrative UI mockup of the CERIST Terminology Aligner Workbench aligning French and Arabic heritage terms">
+              <span class="work-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                Inspect
+              </span>
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Interface Concept</span>
+                <span>2023</span>
+              </div>
+              <h3>CERIST Terminology Aligner Workbench</h3>
+              <p>Cross-lingual French ↔ Arabic term alignment interface supporting model switching across mBERT, All-MiniLM-L6, and ELMo+Seq2Seq, aligned confidence bars, and UMAP embedding neighborhood inspection.</p>
+              <div class="work-footer">
+                <span class="work-venue">ConTeNTS / BUCC 2023 · ACL</span>
+                <button type="button" class="btn-ghost" data-open-lightbox="0">Full view</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="corpus" data-index="1">
+            <button type="button" class="work-thumb" data-open-lightbox="1" aria-label="Inspect COALS Semantic Space Explorer">
+              <img src="assets/work-coals-explorer.jpg" alt="Illustrative visualization of the COALS Semantic Space Explorer showing 57,500 Arabic and French cultural terms">
+              <span class="work-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                Inspect
+              </span>
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Corpus &amp; Data</span>
+                <span>2022</span>
+              </div>
+              <h3>COALS Semantic Space Explorer</h3>
+              <p>2D semantic projection of the 57,500-term Algerian cultural heritage lexicon (27,500 Arabic and 30,000 French terms extracted from comparable Wikipedia pages) with lexical cluster exploration.</p>
+              <div class="work-footer">
+                <span class="work-venue">Springer ICETIS 2021 (pub. 2022)</span>
+                <button type="button" class="btn-ghost" data-open-lightbox="1">Full view</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="interface" data-index="2">
+            <button type="button" class="work-thumb" data-open-lightbox="2" aria-label="Inspect Arabic Plagiarism and Similarity Analyzer">
+              <img src="assets/work-plagiarism-ui.jpg" alt="Illustrative UI mockup of the Arabic Plagiarism and Similarity Analyzer using LSA, Doc2Vec, and Arabic WordNet">
+              <span class="work-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                Inspect
+              </span>
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Interface Concept</span>
+                <span>2016–2022</span>
+              </div>
+              <h3>Arabic Plagiarism &amp; Similarity Analyzer</h3>
+              <p>Side-by-side Arabic document inspection studio combining Latent Semantic Analysis (LSA), Doc2Vec paragraph vectors, and Arabic WordNet synonym matching to surface semantic overlap.</p>
+              <div class="work-footer">
+                <span class="work-venue">Blida 1 Thesis · LSA 2018 · ICAASE 2022</span>
+                <button type="button" class="btn-ghost" data-open-lightbox="2">Full view</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="architecture" data-index="3">
+            <button type="button" class="work-thumb" data-open-lightbox="3" aria-label="Inspect Cross-Lingual NLP Research Pipeline">
+              <img src="assets/work-pipeline-arch.jpg" alt="System architecture diagram illustrating the 5-stage cross-lingual NLP bilingual terminology pipeline">
+              <span class="work-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                Inspect
+              </span>
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>System Architecture</span>
+                <span>2023</span>
+              </div>
+              <h3>Cross-Lingual NLP Research Pipeline</h3>
+              <p>Five-stage methodology from comparable Wikipedia corpus collection and COALS extraction through 200-pair seed dictionary curation, contextualized embedding projection, and P/R/F1 evaluation.</p>
+              <div class="work-footer">
+                <span class="work-venue">ConTeNTS / BUCC 2023 · Varna</span>
+                <button type="button" class="btn-ghost" data-open-lightbox="3">Full view</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Benchmark & Term Alignment Explorer -->
+    <section class="section section-alt" id="benchmarks">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Interactive Data · ConTeNTS 2023</p>
+            <h2 class="section-title">Live Benchmarks &amp; Bilingual Term Explorer</h2>
+            <p class="section-desc">Explore the real experimental results published in <em>Bilingual Terminology Alignment Using Contextualized Embeddings</em> (Setha &amp; Aliane, Varna, 2023).</p>
+          </div>
+        </div>
+
+        <div class="lab-grid">
+          <!-- Benchmark Chart Panel -->
+          <div class="lab-panel reveal">
+            <div class="lab-panel-head">
+              <div>
+                <h3 id="benchTitle">French → Arabic Alignment Scores</h3>
+                <p id="benchSub">Evaluated on 100-term test sample · Table 4 (ACL Anthology)</p>
+              </div>
+              <div class="segmented" role="tablist" aria-label="Select benchmark table">
+                <button type="button" class="active" data-bench="table4" role="tab" aria-selected="true">Table 4 · Baselines</button>
+                <button type="button" data-bench="table2" role="tab" aria-selected="false">Table 2 · Embeddings</button>
+              </div>
+            </div>
+
+            <div class="chart-legend" id="chartLegend">
+              <span><span class="legend-dot" style="background:var(--accent)"></span>Precision</span>
+              <span><span class="legend-dot" style="background:var(--clay)"></span>Recall</span>
+              <span><span class="legend-dot" style="background:var(--amber)"></span>F1-Score</span>
+            </div>
+
+            <div class="bench-list" id="benchList" aria-live="polite">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="lab-footnote">
+              <span>Corpus: 27,500 AR + 30,000 FR terms</span>
+              <span>Seed dictionary: 200 curated pairs</span>
+            </div>
+          </div>
+
+          <!-- Term Pair Explorer Panel -->
+          <div class="lab-panel reveal">
+            <div class="lab-panel-head">
+              <div>
+                <h3>Verified Term Alignment Explorer</h3>
+                <p>Sample outputs from Table 3 &amp; Section 4.3 seed lexicon</p>
+              </div>
+            </div>
+
+            <div class="explorer-controls">
+              <div class="segmented" role="tablist" aria-label="Select alignment model">
+                <button type="button" class="active" data-model="mbert" role="tab" aria-selected="true">mBERT</button>
+                <button type="button" data-model="minilm" role="tab" aria-selected="false">All-MiniLM-L6</button>
+                <button type="button" data-model="seq2seq" role="tab" aria-selected="false">Seq2Seq</button>
+              </div>
+              <input type="search" id="termSearch" class="term-search" placeholder="Filter terms (e.g., patrimoine, culture, UNESCO)..." aria-label="Filter bilingual terms">
+            </div>
+
+            <table class="term-table">
+              <thead>
+                <tr>
+                  <th>French Source</th>
+                  <th style="text-align:right">Arabic Alignment</th>
+                  <th style="text-align:right">Match</th>
+                </tr>
+              </thead>
+              <tbody id="termTableBody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+
+            <div class="lab-footnote">
+              <span id="modelNote">mBERT (110M params, 104 langs) achieved top overall precision.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-strip reveal">
+          <span class="stack-label">Experimental Stack &amp; Compute</span>
+          <div class="stack-items">
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">HuggingFace Transformers</span>
+            <span class="tag">Sentence-Transformers</span>
+            <span class="tag">ELMoForManyLangs</span>
+            <span class="tag">Arabic WordNet</span>
+            <span class="tag tag-accent">4× RTX 2080 Ti</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications Archive -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Academic Output</p>
+            <h2 class="section-title">Publications &amp; Thesis</h2>
+            <p class="section-desc">Peer-reviewed conference papers, Springer book chapter, Arabic NLP articles, and Master's thesis with one-click BibTeX citations.</p>
+          </div>
+        </div>
+
+        <div class="pub-toolbar reveal">
+          <div class="filter-bar" role="group" aria-label="Filter publications">
+            <button class="filter-btn active" type="button" data-pub-filter="all">All (6)</button>
+            <button class="filter-btn" type="button" data-pub-filter="terminology">Terminology</button>
+            <button class="filter-btn" type="button" data-pub-filter="plagiarism">Plagiarism Detection</button>
+            <button class="filter-btn" type="button" data-pub-filter="thesis">Thesis</button>
+          </div>
+          <input type="search" id="pubSearch" class="pub-search" placeholder="Search title, venue, keyword..." aria-label="Search publications">
+        </div>
+
+        <div class="pub-list" id="pubList">
+          <!-- Populated by app.js -->
+        </div>
+        <p class="pub-empty" id="pubEmpty">No publications match your search criteria.</p>
+      </div>
+    </section>
+
+    <!-- Academic Journey & Service -->
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Trajectory &amp; Service</p>
+            <h2 class="section-title">Academic Journey</h2>
+          </div>
+        </div>
+
+        <div class="journey-grid">
+          <div class="timeline reveal">
+            <div class="tl-item current">
+              <div class="tl-date">Present · Algiers, Algeria</div>
+              <h3>PhD Research &amp; Editorial Secretary — CERIST</h3>
+              <p>Advancing research on Arabic–French terminology alignment and contextual NLP in Hassina Aliane's Lab at CERIST. Serving as Editorial Secretary for the <em>RIST</em> scientific journal (ASJP).</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">Sep 2023 · Varna, Bulgaria</div>
+              <h3>ConTeNTS / BUCC 2023 Workshop (ACL Anthology)</h3>
+              <p>Published <em>Bilingual Terminology Alignment Using Contextualized Embeddings</em> comparing ELMo+Seq2Seq, FastText, All-MiniLM-L6, and mBERT on 57,500 Algerian cultural heritage terms.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">Sep 2022 · Constantine, Algeria</div>
+              <h3>5th ICAASE Conference</h3>
+              <p>Presented <em>Enhancing Automatic Plagiarism Detection: Using Doc2vec Model</em> (indexed on DBLP), applying neural paragraph vectors to semantic similarity detection.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">Apr 2022 · Mostaganem, Algeria</div>
+              <h3>ISPA 2022 Symposium</h3>
+              <p>Presented poster <em>Paragraph Vector Model for Plagiarism Detection</em> (Session PII.11) at Université Abdelhamid Ibn Badis, Mostaganem.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">Jan 2022 · Springer</div>
+              <h3>Book Chapter — ICETIS 2021 (Vol. 2)</h3>
+              <p>Published <em>An Unsupervised Semantic Model for Arabic/French Terminology Extraction</em> (pp. 49–59), introducing the COALS-based comparable corpus pipeline.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">Oct 2018 · Arabic NLP</div>
+              <h3>LSA Plagiarism Detection Research Article</h3>
+              <p>Co-authored <em>A Latent Semantic Analysis (LSA) Approach for Plagiarism Detection in Arabic Documents</em> with Hassina Aliane and Amine Aliane.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2016 · Blida, Algeria</div>
+              <h3>Master's Degree in Computer Science — Université Blida 1</h3>
+              <p>Completed Master's thesis <em>Détection de plagiat dans les textes arabes</em> (with Yasmine Attaba) at Université Saâd Dahleb — Blida 1, Faculty of Sciences.</p>
+            </div>
+          </div>
+
+          <aside class="service-box reveal">
+            <div class="service-block">
+              <h3>Editorial Service</h3>
+              <p><strong>Editorial Secretary</strong> (<em>Secrétaire</em>), <em>RIST — Revue d'Information Scientifique et Technique</em>, published by CERIST on the Algerian Scientific Journal Platform (ASJP).</p>
+            </div>
+            <hr class="service-divider">
+            <div class="service-block">
+              <h3>Research Affiliation</h3>
+              <ul class="service-list">
+                <li><strong>Institution:</strong> CERIST, Algiers, Algeria</li>
+                <li><strong>Lab:</strong> Hassina Aliane's Lab (Arabic &amp; Multilingual NLP)</li>
+                <li><strong>Key Co-authors:</strong> Hassina Aliane, Amine Aliane, Yasmine Attaba</li>
+              </ul>
+            </div>
+            <hr class="service-divider">
+            <div class="service-block">
+              <h3>Languages</h3>
+              <div class="tag-row" style="padding-top:0.2rem">
+                <span class="tag tag-accent">Arabic</span>
+                <span class="tag tag-accent">French</span>
+                <span class="tag">English</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Get in Touch</p>
+            <h2 class="section-title">Collaborations, Datasets &amp; Inquiries</h2>
+            <p class="section-desc">Open to research collaborations in Arabic/multilingual NLP, bilingual terminology resources, academic reviewing, and speaking invitations.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-item">
+              <div>
+                <span class="contact-item-label">Institutional Email</span>
+                <span class="contact-item-value">isetha@cerist.dz</span>
+              </div>
+              <button type="button" class="btn-ghost" data-copy="isetha@cerist.dz">Copy</button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-item-label">Research Email</span>
+                <span class="contact-item-value">sethaimene1@gmail.com</span>
+              </div>
+              <button type="button" class="btn-ghost" data-copy="sethaimene1@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-item-label">ORCID iD</span>
+                <span class="contact-item-value mono" style="font-size:0.86rem">0000-0001-7555-5949</span>
+              </div>
+              <button type="button" class="btn-ghost" data-copy="0000-0001-7555-5949">Copy</button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">CERIST · Algiers, Algeria</span>
+              </div>
+              <span class="tag tag-accent">UTC+1</span>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Dr. / Prof. / Name" required>
+              </div>
+              <div class="field">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="email" placeholder="name@institution.edu" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subjectSelect">Topic</label>
+              <select id="subjectSelect" name="subject">
+                <option value="Research Collaboration">Research Collaboration</option>
+                <option value="Dataset / Terminology Resource Request">Dataset / Terminology Resource Request</option>
+                <option value="Academic / PhD Inquiry">Academic / PhD Inquiry</option>
+                <option value="Reviewing or Speaking Invitation">Reviewing or Speaking Invitation</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" placeholder="Write a brief message about your inquiry..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="align-self:flex-start">
+              Prepare Email Draft
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Setha Imene, PhD · CERIST, Algiers, Algeria</span>
+      <div class="footer-links">
+        <a href="https://orcid.org/0000-0001-7555-5949" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a href="https://scholar.google.com/citations?user=L1bs4WXZVgcC&hl=fr" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Setha-Imene" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+        <a href="https://aclanthology.org/people/imene-setha/unverified/" target="_blank" rel="noopener noreferrer">ACL Anthology</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-box lightbox-box">
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="">
+      </div>
+      <div class="lightbox-caption">
+        <div>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="icon-btn" id="lightboxPrev" aria-label="Previous image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightboxNext" aria-label="Next image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="lightboxClose" aria-label="Close lightbox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Citation Modal -->
+  <div class="modal-backdrop" id="citeModal" role="dialog" aria-modal="true" aria-labelledby="citeTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="citeTitle">Cite Publication</h3>
+        <button type="button" class="icon-btn" id="citeClose" aria-label="Close citation dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="segmented" style="margin-bottom:1rem" role="tablist" aria-label="Citation format">
+          <button type="button" class="active" data-cite-tab="bibtex" role="tab" aria-selected="true">BibTeX</button>
+          <button type="button" data-cite-tab="apa" role="tab" aria-selected="false">Formatted</button>
+        </div>
+        <pre class="cite-pre" id="citeContent"></pre>
+        <button type="button" class="btn btn-primary" id="citeCopyBtn">Copy Citation</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
