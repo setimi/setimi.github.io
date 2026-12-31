@@ -21,7 +21,7 @@
     {
       src: 'assets/work-plagiarism-ui.jpg',
       title: 'Arabic Plagiarism & Similarity Analyzer',
-      desc: 'Illustrative side-by-side comparison UI synthesizing Setha Imene’s plagiarism detection lineage: Master’s thesis (Blida 1, 2016), LSA Arabic documents article (2018), and Doc2Vec / Paragraph Vector work (ICAASE & ISPA 2022).'
+      desc: 'Illustrative side-by-side comparison UI synthesizing Setha Imene’s plagiarism detection lineage: LSA Arabic documents article (2018) and Doc2Vec / Paragraph Vector work (ICAASE & ISPA 2022).'
     },
     {
       src: 'assets/work-pipeline-arch.jpg',
@@ -218,27 +218,6 @@
   url     = {https://www.researchgate.net/profile/Setha-Imene}
 }`,
       apa: 'Setha, I., Aliane, H., & Aliane, A. (2018). A Latent Semantic Analysis LSA Approach for Plagiarism Detection in Arabic Documents. ResearchGate.'
-    },
-    {
-      id: 'thesis-2016',
-      year: '2016',
-      type: 'Master’s Thesis',
-      categories: ['thesis', 'plagiarism'],
-      title: 'Détection de plagiat dans les textes arabes',
-      authors: [{ name: 'Imene Setha', me: true }, { name: 'Yasmine Attaba' }],
-      venue: 'Université Saâd Dahleb — Blida 1, Faculté des Sciences, Département d’Informatique',
-      badges: ['LSA', 'Arabic WordNet', 'French / Arabic'],
-      link: 'https://di.univ-blida.dz/jspui/handle/123456789/14228?mode=full',
-      linkLabel: 'Blida DSpace',
-      abstract: 'Master’s thesis presenting an Arabic plagiarism detection system grounded in Latent Semantic Analysis (LSA) and Arabic WordNet to uncover conceptual similarities between pairs of Arabic texts beyond literal word matching.',
-      bibtex: `@mastersthesis{setha-attaba-2016-plagiat,
-  title   = {D{\\'e}tection de plagiat dans les textes arabes},
-  author  = {Setha, Imene and Attaba, Yasmine},
-  school  = {Universit{\\'e} Sa{\\^a}d Dahleb -- Blida 1},
-  year    = {2016},
-  url     = {https://di.univ-blida.dz/jspui/handle/123456789/14228}
-}`,
-      apa: 'Setha, I., & Attaba, Y. (2016). Détection de plagiat dans les textes arabes [Master’s thesis, Université Saâd Dahleb — Blida 1]. http://di.univ-blida.dz:8080/jspui/handle/123456789/14228'
     }
   ];
 

@@ -5,7 +5,7 @@ Interactive, responsive academic portfolio for **Setha Imene (Imene Setha)**, Ph
 ## Included Features
 
 - **Editorial Light & Dark Mode** with persistent theme preference
-- **Verified Academic Profile & Metrics** sourced from ORCID, ACL Anthology, DBLP, ResearchGate, Springer, ISPA 2022, and Université Blida 1 DSpace
+- **Verified Academic Profile & Metrics** sourced from ORCID, ACL Anthology, DBLP, ResearchGate, Springer, and ISPA 2022
 - **Works & Interfaces Gallery** with category filtering and fullscreen keyboard-navigable lightbox
 - **Interactive ConTeNTS / BUCC 2023 Benchmark Chart** comparing `mBERT`, `All-MiniLM-L6`, `Seq2Seq / ELMo`, and `Seq2Seq / FastText` (Table 2 & Table 4)
 - **Live Bilingual Term Alignment Explorer** with real French ↔ Arabic examples (`التراث`, `الجزائري`, `الثقافة`, `الحضارة`, seed dictionary entries)
@@ -21,7 +21,7 @@ The current images in `assets/` are high-resolution illustrative concepts recons
 - `assets/work-bta-interface.jpg` — Screenshot of your terminology alignment interface
 - `assets/work-coals-explorer.jpg` — Screenshot of your COALS semantic space / corpus explorer
 - `assets/work-plagiarism-ui.jpg` — Screenshot of your Arabic plagiarism detection interface
-- `assets/work-pipeline-arch.jpg` — Architecture diagram from your paper/thesis
+- `assets/work-pipeline-arch.jpg` — Architecture diagram from your paper
 
 ## Deploying to GitHub Pages
 
