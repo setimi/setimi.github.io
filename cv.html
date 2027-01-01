@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae — Setha Imene, PhD Researcher · CERIST</title>
+  <meta name="description" content="Academic Curriculum Vitae of Setha Imene (Imene Setha / إيمان سطحة), PhD Researcher in Arabic and Multilingual NLP at CERIST (DRDSI), Algiers, Algeria.">
+  <link rel="canonical" href="https://setimi.github.io/cv.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF7F5;
+      --paper: #FFFFFF;
+      --ink: #221B1B;
+      --ink-sec: #524646;
+      --ink-muted: #786A68;
+      --border: #E6DBD5;
+      --accent: #8A4552;
+      --accent-soft: #F4E8EA;
+      --font-display: 'Newsreader', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-arabic: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .toolbar {
+      max-width: 860px;
+      margin: 20px auto 0;
+      padding: 0 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 15px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn:hover { opacity: 0.9; }
+    .cv-sheet {
+      max-width: 860px;
+      margin: 16px auto 48px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 42px 48px;
+      box-shadow: 0 10px 30px rgba(34,27,27,0.06);
+    }
+    .cv-header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .cv-header h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 31px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .cv-ar {
+      font-family: var(--font-arabic);
+      font-size: 15px;
+      color: var(--accent);
+      margin-top: 2px;
+      font-weight: 500;
+      text-align: left;
+    }
+    .cv-role {
+      margin: 6px 0 0;
+      color: var(--ink-sec);
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+    .cv-contact {
+      text-align: right;
+      font-size: 11.8px;
+      line-height: 1.65;
+      color: var(--ink-sec);
+      flex-shrink: 0;
+    }
+    .cv-contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .cv-section { margin-bottom: 19px; }
+    .cv-section:last-child { margin-bottom: 0; }
+    .cv-section h2 {
+      margin: 0 0 9px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      font-weight: 700;
+    }
+    .cv-summary {
+      margin: 0;
+      color: var(--ink-sec);
+      font-size: 12.8px;
+    }
+    .cv-item {
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+    .cv-item:last-child { margin-bottom: 0; }
+    .cv-date {
+      font-family: var(--font-mono);
+      font-size: 11.2px;
+      color: var(--ink-muted);
+      padding-top: 2px;
+    }
+    .cv-item-title {
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 13px;
+    }
+    .cv-item-sub {
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 12.3px;
+    }
+    .cv-item p, .cv-item ul {
+      margin: 3px 0 0;
+      color: var(--ink-sec);
+      font-size: 12.3px;
+    }
+    .cv-item ul { padding-left: 16px; }
+    .cv-item li { margin-bottom: 2px; }
+    .pub-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .pub-list li {
+      margin-bottom: 7px;
+      font-size: 12.2px;
+      color: var(--ink-sec);
+    }
+    .pub-list li strong { color: var(--ink); }
+    .pub-list a { color: var(--accent); text-decoration: none; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 4px;
+    }
+    .chip {
+      font-size: 11.2px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .metric {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+    .metric strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+    .metric span {
+      font-size: 10.6px;
+      color: var(--ink-muted);
+    }
+    .cv-footer {
+      margin-top: 18px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.6px;
+      color: var(--ink-muted);
+    }
+    @media print {
+      @page { size: A4; margin: 12mm 13mm; }
+      body { background: #fff; font-size: 11.5px; }
+      .toolbar { display: none !important; }
+      .cv-sheet {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+      }
+      .cv-header h1 { font-size: 25px; }
+      .cv-item { break-inside: avoid; }
+      .cv-section { break-inside: avoid; }
+      a { color: inherit !important; }
+    }
+    @media (max-width: 680px) {
+      .cv-sheet { padding: 24px 20px; margin: 12px; }
+      .cv-header { flex-direction: column; }
+      .cv-contact { text-align: left; }
+      .cv-item { grid-template-columns: 1fr; gap: 2px; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .metrics-bar { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn" href="index.html">← Back to Portfolio</a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn" href="assets/Setha-Imene-CV.pdf" download>Download PDF</a>
+      <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="cv-sheet">
+    <header class="cv-header">
+      <div>
+        <h1>Setha Imene</h1>
+        <div class="cv-ar" dir="rtl">إيمان سطحة</div>
+        <p class="cv-role">PhD Researcher in Arabic &amp; Multilingual NLP · Research Support Engineer</p>
+        <p class="cv-role" style="font-size:12.2px;color:var(--ink-muted)">DRDSI · CERIST, Algiers, Algeria</p>
+      </div>
+      <div class="cv-contact">
+        <div><a href="mailto:isetha@cerist.dz">isetha@cerist.dz</a> · <a href="mailto:sethaimene1@gmail.com">sethaimene1@gmail.com</a></div>
+        <div>Portfolio: <a href="https://setimi.github.io/">setimi.github.io</a></div>
+        <div>GitHub: <a href="https://github.com/setimi">github.com/setimi</a></div>
+        <div>ORCID: <a href="https://orcid.org/0000-0001-7555-5949">0000-0001-7555-5949</a></div>
+        <div>Algiers, Algeria</div>
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <h2>Research Profile</h2>
+      <p class="cv-summary">
+        Natural Language Processing researcher in the <strong>DRDSI</strong> (<em>Division Recherche et Développement en Sciences de l'Information</em>) at <strong>CERIST</strong>, member of the NLP &amp; Digital Content Team (Hassina Aliane's Lab), and Editorial Secretary of the <em>RIST</em> scientific journal. Specializing in unsupervised Arabic–French bilingual terminology extraction (<strong>COALS / NC-COALS</strong>), contextualized cross-lingual embeddings (ELMo, mBERT, MiniLM), and semantic plagiarism detection (LSA, Doc2Vec, Arabic WordNet).
+      </p>
+    </section>
+
+    <div class="metrics-bar">
+      <div class="metric"><strong>6 + 1</strong><span>Works &amp; 2026 Manuscript</span></div>
+      <div class="metric"><strong>57,500</strong><span>AR–FR Heritage Corpus</span></div>
+      <div class="metric"><strong>100%</strong><span>NC-COALS P@10 &amp; P@25</span></div>
+      <div class="metric"><strong>741+</strong><span>RG Reads · 15+ Citations</span></div>
+    </div>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="cv-item">
+        <div class="cv-date">Sep 2016 – Present</div>
+        <div>
+          <div class="cv-item-title">Doctoral Research (Doctorante) in Natural Language Processing</div>
+          <div class="cv-item-sub">Institut Supérieur Arabe de Traduction (ISAT), Algiers, Algeria</div>
+          <p>Research conducted in partnership with CERIST (DRDSI) on Arabic–French bilingual terminology extraction and alignment from comparable cultural-heritage corpora.</p>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date">Sep 2016</div>
+        <div>
+          <div class="cv-item-title">Master 2 in Software Engineering (Ingénierie Logicielle)</div>
+          <div class="cv-item-sub">Université Saad Dahleb Blida 1, Blida, Algeria</div>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date">Jun 2014</div>
+        <div>
+          <div class="cv-item-title">Bachelor's Degree (Licence) in Software Engineering</div>
+          <div class="cv-item-sub">Université Saad Dahleb Blida 1, Blida, Algeria</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Research &amp; Teaching Experience</h2>
+      <div class="cv-item">
+        <div class="cv-date">2018 – Present</div>
+        <div>
+          <div class="cv-item-title">Research Support Engineer (Ingénieur d'aide à la recherche) &amp; Associate Researcher</div>
+          <div class="cv-item-sub">CERIST — Research Center on Scientific and Technical Information (DRDSI), Algiers</div>
+          <ul>
+            <li>Design and development of bilingual NLP applications, semantic extraction engines, and research web platforms.</li>
+            <li>Scientific publications, proofreading, and editorial secretariat for the <em>RIST</em> journal (ASJP).</li>
+            <li>Co-organization of national and lab scientific events (including SPLAI 2026 with ENS Bouzaréah).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date">2017 – 2018</div>
+        <div>
+          <div class="cv-item-title">Temporary Lecturer (Enseignante temporaire)</div>
+          <div class="cv-item-sub">Université d'Alger 2 (Ben Aknoun), Algiers</div>
+          <p>Taught Natural Language Processing and foundational Computer Science courses.</p>
+        </div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-date">2016 – 2017</div>
+        <div>
+          <div class="cv-item-title">Content Analysis &amp; NLP Developer</div>
+          <div class="cv-item-sub">CRSTDLA — Scientific &amp; Technical Research Center for Arabic Language Development, Algiers</div>
+          <p>Web application development and Arabic Natural Language Processing workflows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Selected Publications &amp; Communications</h2>
+      <ol class="pub-list">
+        <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2026). <em>A Hybrid Distributional–Neural Framework for Bilingual Terminology Extraction.</em> Working paper / submitted PhD manuscript, CERIST / DRDSI. Live lab: <a href="https://setimi.github.io/nc-coals-platform/">setimi.github.io/nc-coals-platform</a>.</li>
+        <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2026, April 8). <em>Une approche novatrice pour l’extraction terminologique bilingue basée sur le modèle sémantique COALS.</em> Colloque national SPLAI 2026, ENS Bouzaréah × CERIST, Algiers (Session 1).</li>
+        <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2023). <em>Bilingual Terminology Alignment Using Contextualized Embeddings.</em> Proc. ConTeNTS / 16th BUCC Workshop, pp. 1–8, Varna, Bulgaria (ACL Anthology). DOI: <a href="https://doi.org/10.26615/978-954-452-090-8_001">10.26615/978-954-452-090-8_001</a>.</li>
+        <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2022, September). <em>Enhancing Automatic Plagiarism Detection: Using Doc2vec Model.</em> 5th International Conference on Advanced Aspects of Software Engineering (ICAASE 2022), Constantine, Algeria. DBLP: <a href="https://dblp.org/rec/conf/icaase/SethaA22">conf/icaase/SethaA22</a>.</li>
+        <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2022, April). <em>Paragraph Vector Model for Plagiarism Detection.</em> Poster Session PII.11, ISPA 2022, Université Abdelhamid Ibn Badis, Mostaganem, Algeria.</li>
+        <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2022). <em>An Unsupervised Semantic Model for Arabic/French Terminology Extraction.</em> In <em>Proc. ICETIS 2021, Vol. 2</em> (pp. 49–59). Springer. DOI: <a href="https://doi.org/10.1007/978-3-030-85990-9_5">10.1007/978-3-030-85990-9_5</a>.</li>
+        <li><strong>Setha, I.</strong>, Aliane, H., &amp; Aliane, A. (2018, October). <em>A Latent Semantic Analysis LSA Approach for Plagiarism Detection in Arabic Documents.</em> Research article, ResearchGate.</li>
+      </ol>
+    </section>
+
+    <section class="cv-section">
+      <h2>Open-Source Research Software</h2>
+      <div class="cv-item">
+        <div class="cv-date">2026 – 2027</div>
+        <div>
+          <div class="cv-item-title">NC-COALS Platform — Arabic–French Bilingual Terminology Extraction &amp; Alignment</div>
+          <div class="cv-item-sub"><a href="https://github.com/setimi/nc-coals-platform">github.com/setimi/nc-coals-platform</a> · <a href="https://setimi.github.io/nc-coals-platform/">Live Browser Demo</a></div>
+          <p>Full-stack Python FastAPI backend (NumPy, SciPy sparse matrices, scikit-learn TruncatedSVD), automated pytest CI, CITATION.cff metadata, Pyodide WebAssembly real-Python mode, and Transformers.js cross-lingual alignment studio (MIT License).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <div class="grid-2">
+        <div>
+          <h2>Scientific Service &amp; Training</h2>
+          <ul style="margin:0;padding-left:16px;font-size:12.1px;color:var(--ink-sec)">
+            <li><strong>Editorial Secretary</strong> (<em>Secrétaire</em>), <em>RIST</em> journal (CERIST / ASJP).</li>
+            <li><strong>Co-organizer</strong>, SPLAI 2026 National Conference (ENS Bouzaréah × CERIST).</li>
+            <li><strong>Training Design (CERIST):</strong> 5-day <em>Python Programming</em> course &amp; 5-day <em>Machine Learning</em> course.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Technical Skills &amp; Languages</h2>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">PyTorch</span>
+            <span class="chip">HuggingFace Transformers</span>
+            <span class="chip">Sentence-Transformers</span>
+            <span class="chip">scikit-learn &amp; SciPy</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Arabic WordNet</span>
+            <span class="chip">COALS / LSA / Doc2Vec</span>
+            <span class="chip">Pyodide &amp; Transformers.js</span>
+            <span class="chip">Docker &amp; Git</span>
+          </div>
+          <p style="margin:8px 0 0;font-size:12px;color:var(--ink-sec)"><strong>Languages:</strong> Arabic (Native) · French (Fluent) · English (Professional Academic)</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="cv-footer">
+      <span>Setha Imene · Academic Curriculum Vitae</span>
+      <span>Last updated: January 2027 · Metrics from ORCID, Google Scholar &amp; ResearchGate</span>
+    </footer>
+  </main>
+</body>
+</html>

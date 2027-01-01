@@ -9,19 +9,19 @@
   /* ---------- Verified Data ---------- */
   const WORKS = [
     {
-      src: 'assets/work-bta-interface.jpg?v=2',
-      title: 'CERIST Terminology Aligner Workbench',
-      desc: 'Illustrative interface mockup based on ConTeNTS/BUCC 2023 (Varna). Supports French → Arabic alignment comparison across mBERT, All-MiniLM-L6, and ELMo+Seq2Seq, plus UMAP cluster preview. Replace assets/work-bta-interface.jpg with your actual screenshot anytime.'
+      src: 'assets/work-bta-interface.jpg?v=3',
+      title: 'NC-COALS Alignment Studio (T9)',
+      desc: 'Live screenshot of the cross-lingual Arabic ↔ French Alignment Studio in nc-coals-platform (MiniLM-L12-v2 & mBERT modes, cosine similarity heatmap, threshold θ, and mutual 1:1 filtering). Source: github.com/setimi/nc-coals-platform.'
     },
     {
-      src: 'assets/work-coals-explorer.jpg?v=2',
-      title: 'COALS Semantic Space Explorer',
-      desc: 'Illustrative corpus explorer for the 57,500-term Arabic/French Algerian cultural heritage dataset (27,500 Arabic + 30,000 French terms) constructed in Springer ICETIS 2021 (pub. 2022). Replace assets/work-coals-explorer.jpg with your real plots anytime.'
+      src: 'assets/work-coals-explorer.jpg?v=3',
+      title: 'NC-COALS Extraction Studio (Step 4b)',
+      desc: 'Live screenshot of the FastAPI + SciPy/TruncatedSVD Extraction Studio running NC-COALS (Step 4b) with interactive hyperparameter sliders (α, β, γ), morphosyntactic gating, and 2D semantic space visualization. Source: github.com/setimi/nc-coals-platform.'
     },
     {
       src: 'assets/work-plagiarism-ui.jpg?v=2',
       title: 'Arabic Plagiarism & Similarity Analyzer',
-      desc: 'Illustrative side-by-side comparison UI synthesizing Setha Imene’s plagiarism detection lineage: LSA Arabic documents article (2018) and Doc2Vec / Paragraph Vector work (ICAASE & ISPA 2022).'
+      desc: 'Architectural UI concept synthesizing Setha Imene’s plagiarism detection lineage: LSA Arabic documents article (2018) and Doc2Vec / Paragraph Vector work (ICAASE & ISPA 2022). Try the interactive Similarity Explorer below.'
     },
     {
       src: 'assets/work-pipeline-arch.jpg?v=2',
@@ -227,8 +227,8 @@
       authors: [{ name: 'Setha Imene', me: true }, { name: 'Aliane Hassina' }],
       venue: 'Proceedings of ICETIS 2021, Vol. 2, Springer, pp. 49–59',
       badges: ['Springer', 'COALS', 'DOI: 10.1007/978-3-030-85990-9_5'],
-      link: 'https://orcid.org/0000-0001-7555-5949',
-      linkLabel: 'ORCID / DOI',
+      link: 'https://doi.org/10.1007/978-3-030-85990-9_5',
+      linkLabel: 'Springer DOI',
       abstract: 'Introduces an unsupervised approach for automatic bilingual Arabic/French terminology extraction targeting the "Algerian Culture" domain. Constructs a semantic space for context understanding by adopting COALS (Correlated Occurrence Analogue to Lexical Semantics) over comparable Wikipedia corpora.',
       bibtex: `@incollection{setha-aliane-2022-coals,
   title     = {An Unsupervised Semantic Model for Arabic/French Terminology Extraction},
@@ -250,8 +250,8 @@
       authors: [{ name: 'Setha Imene', me: true }, { name: 'Hassina Aliane' }, { name: 'Amine Aliane' }],
       venue: 'ResearchGate Preprint / Full-text Article · Oct 2018',
       badges: ['LSA', 'Arabic NLP', '4 Figures'],
-      link: 'https://www.researchgate.net/profile/Setha-Imene',
-      linkLabel: 'ResearchGate',
+      link: 'https://www.researchgate.net/publication/329610376',
+      linkLabel: 'ResearchGate Paper',
       abstract: 'Proposes and evaluates Latent Semantic Analysis (LSA) for similarity computation in Arabic documents, alongside a comparative architectural review of Arabic plagiarism detection systems including Aplag, APD, Two-Level APD (2L-APD), and fuzzy similarity approaches.',
       bibtex: `@article{setha-aliane-2018-lsa,
   title   = {A Latent Semantic Analysis LSA Approach for Plagiarism Detection in Arabic Documents},
