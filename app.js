@@ -671,15 +671,40 @@
     }
   });
 
-  /* ---------- Contact Form (Gmail Web + Mail App + Copy Draft) ---------- */
+  /* ---------- Contact Form (Direct send via FormSubmit + fallback) ---------- */
+  const contactForm = $('#contactForm');
+  const submitBtn = $('#contactSubmitBtn');
+  const formStatus = $('#formStatus');
   const draftPanel = $('#draftPanel');
   const draftGmailLink = $('#draftGmailLink');
   const draftMailtoLink = $('#draftMailtoLink');
   const draftCopyBtn = $('#draftCopyBtn');
+  const DEFAULT_BTN_HTML = submitBtn.innerHTML;
+  const CONTACT_EMAIL = 'sethaimene1@gmail.com';
   let lastDraftText = '';
 
-  $('#contactForm').addEventListener('submit', e => {
+  function setStatus(type, text) {
+    formStatus.className = `form-status status-${type}`;
+    formStatus.textContent = text;
+    formStatus.hidden = false;
+  }
+
+  function populateFallback(name, email, subject, message) {
+    const rawSubject = `[Portfolio] ${subject} — ${name}`;
+    const rawBody = `From: ${name} (${email})\nTopic: ${subject}\n\n${message}`;
+    const mailSubject = encodeURIComponent(rawSubject);
+    const mailBody = encodeURIComponent(rawBody);
+    lastDraftText = `To: ${CONTACT_EMAIL}\nSubject: ${rawSubject}\n\n${rawBody}`;
+    draftGmailLink.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${mailSubject}&body=${mailBody}`;
+    draftMailtoLink.href = `mailto:${CONTACT_EMAIL}?subject=${mailSubject}&body=${mailBody}`;
+    draftPanel.hidden = false;
+  }
+
+  contactForm.addEventListener('submit', async e => {
     e.preventDefault();
+    const honey = ($('#formHoney')?.value || '').trim();
+    if (honey) return; // bot trap
+
     const name = $('#senderName').value.trim();
     const email = $('#senderEmail').value.trim();
     const subject = $('#subjectSelect').value;
@@ -688,18 +713,54 @@
       showToast('Please fill in all fields.');
       return;
     }
-    const rawSubject = `[Portfolio] ${subject} — ${name}`;
-    const rawBody = `From: ${name} (${email})\nTopic: ${subject}\n\n${message}`;
-    const mailSubject = encodeURIComponent(rawSubject);
-    const mailBody = encodeURIComponent(rawBody);
-    const to = 'isetha@cerist.dz';
 
-    lastDraftText = `To: ${to}\nSubject: ${rawSubject}\n\n${rawBody}`;
-    draftGmailLink.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}&su=${mailSubject}&body=${mailBody}`;
-    draftMailtoLink.href = `mailto:${to}?subject=${mailSubject}&body=${mailBody}`;
-    draftPanel.hidden = false;
-    draftPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    showToast('Draft ready — choose Gmail, Mail App, or Copy.');
+    draftPanel.hidden = true;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+    setStatus('sending', `Sending your message to ${CONTACT_EMAIL}…`);
+
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          topic: subject,
+          message,
+          _subject: `[Portfolio] ${subject} — ${name}`,
+          _replyto: email,
+          _template: 'table',
+          _captcha: 'false',
+          _honey: honey
+        })
+      });
+
+      const data = await res.json().catch(() => ({}));
+      const msg = (data.message || '').toLowerCase();
+
+      if (res.ok && String(data.success) !== 'false') {
+        if (msg.includes('activat') || msg.includes('confirm')) {
+          setStatus('success', `Almost done! A one-time confirmation email was sent to ${CONTACT_EMAIL}. Open that email and click "Activate Form" to receive this and all future messages.`);
+        } else {
+          setStatus('success', `Message sent! Thank you, ${name} — your email has been delivered to ${CONTACT_EMAIL}.`);
+          contactForm.reset();
+        }
+        showToast('Message sent!');
+      } else {
+        throw new Error(data.message || `HTTP ${res.status}`);
+      }
+    } catch (err) {
+      populateFallback(name, email, subject, message);
+      setStatus('error', 'Could not send automatically right now (network or blocker). Use one of the quick options below.');
+      showToast('Use Gmail, Mail App, or Copy below.');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = DEFAULT_BTN_HTML;
+    }
   });
 
   draftCopyBtn.addEventListener('click', () => {
