@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -23,15 +23,16 @@
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="Setha Imene Home">
         <span class="brand-monogram" aria-hidden="true">IS</span>
-        <span>Setha Imene <span class="brand-sub">· PhD Researcher</span></span>
+        <span>Setha Imene <span class="brand-sub">· PhD Candidate</span></span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
         <a href="#research">Research</a>
-        <a href="#works">Works &amp; Interfaces</a>
+        <a href="#works">Works</a>
         <a href="#benchmarks">Benchmarks</a>
         <a href="#publications">Publications</a>
-        <a href="#journey">Journey</a>
+        <a href="#journey">Experience</a>
+        <a href="cv.html">CV</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -53,13 +54,11 @@
       <div class="container">
         <div class="hero-grid">
           <div class="reveal">
-            <p class="eyebrow">CERIST · Algiers, Algeria</p>
+            <p class="eyebrow">CERIST (DRDSI) · Algiers, Algeria</p>
             <h1>Setha Imene</h1>
-            <p class="hero-subtitle">PhD Researcher in Arabic &amp; Multilingual Natural Language Processing</p>
+            <p class="hero-subtitle">Research Engineer &amp; PhD Candidate in Arabic &amp; Multilingual NLP</p>
             <p class="hero-bio">
-              Researcher in the <strong>DRDSI</strong> (<em>Division Recherche et Développement en Sciences de l'Information</em>) at <strong>CERIST</strong>,
-              member of the <strong>Natural Language Processing &amp; Digital Content Team</strong> (Hassina Aliane's Lab). Specializing in <strong>Arabic–French bilingual terminology extraction and alignment</strong>,
-              contextualized embeddings (ELMo, mBERT, MiniLM), and semantic plagiarism detection. Editorial Secretary of the <strong>RIST</strong> scientific journal.
+              PhD candidate (<strong>ISAT</strong>) and Research Support Engineer in the <strong>NLP &amp; Digital Content Team</strong> at <strong>CERIST</strong> (Hassina Aliane's Lab). My work focuses on <strong>Arabic–French bilingual terminology extraction and alignment</strong>, contextualized embeddings, semantic plagiarism detection, and academic web platforms.
             </p>
 
             <div class="hero-cta">
@@ -67,7 +66,7 @@
                 Explore Publications
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </a>
-              <a href="#works" class="btn btn-secondary">Works &amp; Interfaces</a>
+              <a href="cv.html" class="btn btn-secondary">View / Print CV</a>
               <button type="button" class="btn btn-ghost" id="heroCopyEmail" data-copy="isetha@cerist.dz">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                 isetha@cerist.dz
@@ -198,6 +197,7 @@
           <div class="filter-bar" role="group" aria-label="Filter works">
             <button class="filter-btn active" type="button" data-work-filter="all">All</button>
             <button class="filter-btn" type="button" data-work-filter="interface">Interfaces</button>
+            <button class="filter-btn" type="button" data-work-filter="web">Web Platforms</button>
             <button class="filter-btn" type="button" data-work-filter="corpus">Corpus &amp; Data</button>
             <button class="filter-btn" type="button" data-work-filter="architecture">Architecture</button>
           </div>
@@ -205,7 +205,7 @@
 
         <div class="source-note reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-          <span><strong>Note on visual assets:</strong> These crisp mockups and architecture visuals are illustrative previews reconstructed from Setha Imene's published papers (ConTeNTS 2023, Springer ICETIS 2022, LSA 2018, and ICAASE 2022). Original screenshots and portrait photos from your Google Doc can be dropped directly into <code>assets/</code> to replace them in one step.</span>
+          <span><strong>Note on visual assets:</strong> These visuals are illustrative concepts reconstructed from Setha Imene's published papers and conference web projects. Original screenshots and portrait photos can be dropped directly into <code>assets/</code> to replace them in one step.</span>
         </div>
 
         <div class="gallery-grid" id="galleryGrid">
@@ -293,6 +293,53 @@
               <div class="work-footer">
                 <span class="work-venue">ConTeNTS / BUCC 2023 · Varna</span>
                 <button type="button" class="btn-ghost" data-open-lightbox="3">Full view</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="web" data-index="4">
+            <button type="button" class="work-thumb" data-open-lightbox="4" aria-label="Inspect Assia Djebar 2026 Colloquium Website">
+              <img src="assets/work-assia-djebar-ui.jpg?v=5" alt="Illustrative UI mockup of the Assia Djebar 2026 national colloquium website">
+              <span class="work-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                Inspect
+              </span>
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Web Platform</span>
+                <span>2026</span>
+              </div>
+              <h3>Assia Djebar 2026 Colloquium Website</h3>
+              <p>Responsive web site designed for the national colloquium <em>« Assia Djebar : voix de femmes, mémoire du monde »</em>, featuring mobile/desktop layout optimization, program overview, and embedded INA archival video.</p>
+              <div class="work-footer">
+                <span class="work-venue">Univ. Ibn Khaldoun Tiaret × CERIST</span>
+                <div style="display:flex;gap:0.4rem">
+                  <a class="btn-ghost" href="https://fll.univ-tiaret.dz/?p=9231" target="_blank" rel="noopener noreferrer">Faculty page ↗</a>
+                  <button type="button" class="btn-ghost" data-open-lightbox="4">Full view</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="web" data-index="5">
+            <button type="button" class="work-thumb" data-open-lightbox="5" aria-label="Inspect AIDH 2026 Conference Platform">
+              <img src="assets/work-aidh-site-ui.jpg?v=5" alt="Illustrative UI mockup of the AIDH 2026 conference web platform at aidh.cerist.dz">
+              <span class="work-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+                Inspect
+              </span>
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Web Platform</span>
+                <span>2026</span>
+              </div>
+              <h3>AIDH 2026 Conference Platform</h3>
+              <p>Full restoration, database recovery, HTTPS enforcement, and SSH key hardening of the <em>Artificial Intelligence &amp; Digital Humanities</em> international conference site hosted at CERIST.</p>
+              <div class="work-footer">
+                <span class="work-venue">aidh.cerist.dz · CERIST</span>
+                <button type="button" class="btn-ghost" data-open-lightbox="5">Full view</button>
               </div>
             </div>
           </article>
@@ -422,80 +469,82 @@
       </div>
     </section>
 
-    <!-- Academic Journey & Service -->
+    <!-- Experience, Events & Education -->
     <section class="section section-alt" id="journey">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <p class="section-kicker">Trajectory &amp; Service</p>
-            <h2 class="section-title">Academic Journey</h2>
+            <p class="section-kicker">Experience &amp; Service</p>
+            <h2 class="section-title">Career, Events &amp; Education</h2>
+            <p class="section-desc">Institutional roles, teaching, scientific event organization, and web platform work. Individual papers appear in <a href="#publications">Publications</a> above.</p>
           </div>
+          <a href="cv.html" class="btn btn-secondary">Open Printable CV ↗</a>
         </div>
 
         <div class="journey-grid">
           <div class="timeline reveal">
             <div class="tl-item current">
-              <div class="tl-date">Present · Algiers, Algeria</div>
-              <h3>PhD Research &amp; Editorial Secretary — CERIST (DRDSI)</h3>
-              <p>Advancing research on Arabic–French bilingual terminology extraction &amp; alignment in the Natural Language Processing &amp; Digital Content Team (Hassina Aliane's Lab). Serving as Editorial Secretary for the <em>RIST</em> journal (ASJP).</p>
+              <div class="tl-date">2018–Present · CERIST (DRDSI)</div>
+              <h3>Research Support Engineer &amp; Editorial Secretary</h3>
+              <p>NLP &amp; Digital Content Team (Hassina Aliane's Lab), Algiers — application design, research publication, event organization, and Editorial Secretary for the <em>RIST</em> journal (ASJP).</p>
             </div>
             <div class="tl-item">
-              <div class="tl-date">Apr 8, 2026 · Bouzaréah, Algiers</div>
-              <h3>SPLAI 2026 National Conference — Speaker &amp; Co-organizer</h3>
-              <p>Presented <em>Une approche novatrice pour l’extraction terminologique bilingue basée sur le modèle sémantique COALS</em> (Session 1) and contributed to co-organizing the event with ENS Bouzaréah and CERIST.</p>
+              <div class="tl-date">2026 · CERIST, Algiers</div>
+              <h3>AIDH 2026 Conference Platform — Web Restoration</h3>
+              <p>Restored and hardened <em>aidh.cerist.dz</em> (database recovery, HTTPS/SSL enforcement, SSH key security, and firewall coordination).</p>
             </div>
             <div class="tl-item">
-              <div class="tl-date">Sep 2023 · Varna, Bulgaria</div>
-              <h3>ConTeNTS / BUCC 2023 Workshop (ACL Anthology)</h3>
-              <p>Published <em>Bilingual Terminology Alignment Using Contextualized Embeddings</em> comparing ELMo+Seq2Seq, FastText, All-MiniLM-L6, and mBERT on 57,500 Algerian cultural heritage terms.</p>
+              <div class="tl-date">Apr 21–22, 2026 · Tiaret × CERIST</div>
+              <h3>Colloque national « Assia Djebar » — Committee &amp; Website</h3>
+              <p>Organizing committee member (<em>Ingénieure, Cerist-Alger</em>) and designer of the responsive colloquium website with embedded INA archival media.</p>
             </div>
             <div class="tl-item">
-              <div class="tl-date">Sep 2022 · Constantine, Algeria</div>
-              <h3>5th ICAASE Conference</h3>
-              <p>Presented <em>Enhancing Automatic Plagiarism Detection: Using Doc2vec Model</em> (indexed on DBLP), applying neural paragraph vectors to semantic similarity detection.</p>
+              <div class="tl-date">Apr 8, 2026 · Bouzaréah × CERIST</div>
+              <h3>SPLAI 2026 National Conference — Co-organizer &amp; Speaker</h3>
+              <p>Co-organized the national symposium with ENS Bouzaréah and contributed to the program and abstract booklet.</p>
             </div>
             <div class="tl-item">
-              <div class="tl-date">Apr 2022 · Mostaganem, Algeria</div>
-              <h3>ISPA 2022 Symposium</h3>
-              <p>Presented poster <em>Paragraph Vector Model for Plagiarism Detection</em> (Session PII.11) at Université Abdelhamid Ibn Badis, Mostaganem.</p>
+              <div class="tl-date">2017–2018 · Ben Aknoun, Algiers</div>
+              <h3>Adjunct Lecturer (Enseignante temporaire)</h3>
+              <p>Taught Natural Language Processing and Computer Science coursework at Université Ben Aknoun (Algiers).</p>
             </div>
             <div class="tl-item">
-              <div class="tl-date">Jan 2022 · Springer</div>
-              <h3>Book Chapter — ICETIS 2021 (Vol. 2)</h3>
-              <p>Published <em>An Unsupervised Semantic Model for Arabic/French Terminology Extraction</em> (pp. 49–59), introducing the COALS-based comparable corpus pipeline.</p>
-            </div>
-            <div class="tl-item">
-              <div class="tl-date">Oct 2018 · Arabic NLP</div>
-              <h3>LSA Plagiarism Detection Research Article</h3>
-              <p>Co-authored <em>A Latent Semantic Analysis (LSA) Approach for Plagiarism Detection in Arabic Documents</em> with Hassina Aliane and Amine Aliane.</p>
+              <div class="tl-date">2016–2017 · CRSTDLA, Algiers</div>
+              <h3>Content Analyst &amp; Web Developer</h3>
+              <p>Web development and Arabic NLP content analysis at the Scientific and Technical Research Center for Arabic Language Development.</p>
             </div>
           </div>
 
           <aside class="service-box reveal">
             <div class="service-block">
-              <h3>Scientific Service</h3>
+              <h3>Education</h3>
               <ul class="service-list">
-                <li><strong>Editorial Secretary</strong> (<em>Secrétaire</em>), <em>RIST</em> journal (CERIST / ASJP).</li>
-                <li><strong>Co-organizer</strong>, <em>SPLAI 2026</em> National Conference (ENS Bouzaréah × CERIST, Apr 2026).</li>
+                <li><strong>PhD Candidate</strong> — Institut Supérieur Arabe de Traduction (ISAT), since Sep 2016.</li>
+                <li><strong>Master 2, Software Engineering</strong> — Saad Dahleb Blida University (Sep 2016).</li>
+                <li><strong>BSc, Software Engineering</strong> — Saad Dahleb Blida University (Jun 2014).</li>
               </ul>
             </div>
             <hr class="service-divider">
             <div class="service-block">
               <h3>Training Design (CERIST)</h3>
               <ul class="service-list">
-                <li><strong>Python Programming</strong> — 5-day foundational course (Jupyter, Colab, Spyder).</li>
-                <li><strong>Machine Learning</strong> — 5-day foundational course (preprocessing, supervised &amp; unsupervised ML).</li>
+                <li><strong>Python Programming</strong> — 5-day course (Jupyter, Colab, Spyder).</li>
+                <li><strong>Machine Learning</strong> — 5-day course (preprocessing, supervised &amp; unsupervised ML).</li>
               </ul>
             </div>
             <hr class="service-divider">
             <div class="service-block">
-              <h3>Research Affiliation</h3>
+              <h3>Profile &amp; Skills</h3>
               <ul class="service-list">
                 <li><strong>Name (AR):</strong> <span class="arabic">إيمان سطحة</span></li>
-                <li><strong>Division:</strong> DRDSI · CERIST, Algiers</li>
-                <li><strong>Team / Lab:</strong> NLP &amp; Digital Content Team (Hassina Aliane's Lab)</li>
-                <li><strong>Key Co-authors:</strong> Hassina Aliane, Amine Aliane</li>
+                <li><strong>Co-authors:</strong> Hassina Aliane, Amine Aliane</li>
               </ul>
+              <div class="tag-row" style="padding-top:0.55rem">
+                <span class="tag">Arabic/FR NLP</span>
+                <span class="tag">Web Design</span>
+                <span class="tag">Linux &amp; SSH</span>
+                <span class="tag">Proofreading</span>
+              </div>
             </div>
             <hr class="service-divider">
             <div class="service-block">
@@ -619,6 +668,7 @@
         <a href="https://scholar.google.com/citations?user=L1bs4WXZVgcC&hl=fr" target="_blank" rel="noopener noreferrer">Google Scholar</a>
         <a href="https://www.researchgate.net/profile/Setha-Imene" target="_blank" rel="noopener noreferrer">ResearchGate</a>
         <a href="https://aclanthology.org/people/imene-setha/unverified/" target="_blank" rel="noopener noreferrer">ACL Anthology</a>
+        <a href="cv.html">CV</a>
       </div>
     </div>
   </footer>
@@ -671,6 +721,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

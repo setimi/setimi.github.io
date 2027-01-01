@@ -27,6 +27,16 @@
       src: 'assets/work-pipeline-arch.jpg?v=2',
       title: 'Cross-Lingual NLP Research Pipeline',
       desc: 'Five-stage system architecture diagram illustrating Wikipedia comparable corpus acquisition, COALS extraction, 200-pair seed dictionary creation, contextualized embeddings (ELMo, mBERT, MiniLM, Seq2Seq), and P/R/F1 evaluation.'
+    },
+    {
+      src: 'assets/work-assia-djebar-ui.jpg?v=5',
+      title: 'Assia Djebar 2026 Colloquium Website',
+      desc: 'Illustrative UI concept for the website built for the national colloquium « Assia Djebar : voix de femmes, mémoire du monde » (Université Ibn Khaldoun — Tiaret × CERIST, April 21–22, 2026). Includes responsive mobile/desktop layout and embedded INA archival video. Replace assets/work-assia-djebar-ui.jpg with a live screenshot or add the public link anytime.'
+    },
+    {
+      src: 'assets/work-aidh-site-ui.jpg?v=5',
+      title: 'AIDH 2026 Conference Platform (aidh.cerist.dz)',
+      desc: 'Illustrative UI concept for CERIST’s international conference platform Artificial Intelligence and Digital Humanities (aidh.cerist.dz). Covers full site restoration, database reconnection, HTTPS enforcement, and SSH server hardening.'
     }
   ];
 
@@ -116,7 +126,7 @@
       badges: ['SPLAI 2026', 'Term Extraction', 'COALS', 'ENSB × CERIST'],
       link: 'https://www.splai.ensb.dz',
       linkLabel: 'SPLAI Website',
-      abstract: 'Presented in Session 1 of the SPLAI 2026 national conference (co-organized by ENS Bouzaréah and CERIST; also cited in English in the DRDSI 2026 annual report as "Automatic Bilingual Terminology Extraction"). Presents an innovative bilingual terminology extraction approach grounded in the COALS (Correlated Occurrence Analogue to Lexical Semantics) semantic model for specialized Arabic–French domains.',
+      abstract: 'Dans cet article, nous nous concentrons sur l’extraction automatique de terminologie bilingue (EATB) à partir d’un corpus comparable dans le domaine du patrimoine culturel algérien pour les langues arabe et française (extraction de termes monolingues et alignement terminologique bilingue). Nous proposons une approche combinant un modèle sémantique COALS pour l’extraction de termes et un modèle de type Transformer pour la mise en correspondance des équivalents terminologiques.',
       bibtex: `@inproceedings{setha-aliane-2026-splai,
   title     = {Une approche novatrice pour l'extraction terminologique bilingue basée sur le modèle sémantique {COALS}},
   author    = {Setha, Imene and Aliane, Hassina},
@@ -181,20 +191,22 @@
       categories: ['plagiarism'],
       title: 'Enhancing Automatic Plagiarism Detection: Using Doc2vec Model',
       authors: [{ name: 'Imene Setha', me: true }, { name: 'Hassina Aliane' }],
-      venue: '5th International Conference on Advanced Aspects of Software Engineering (ICAASE 2022), Constantine, Algeria',
-      badges: ['DBLP Indexed', 'Doc2Vec', 'Sep 2022'],
+      venue: '5th International Conference on Advanced Aspects of Software Engineering (ICAASE 2022), IEEE, pp. 1–5, Constantine, Algeria',
+      badges: ['IEEE', 'DBLP Indexed', 'Doc2Vec', 'Sep 2022'],
       link: 'https://dblp.org/rec/conf/icaase/SethaA22',
       linkLabel: 'DBLP Record',
       abstract: 'Investigates distributed paragraph vector representations (Doc2Vec) to improve automatic semantic plagiarism detection, moving beyond lexical surface overlap to capture document- and paragraph-level contextual similarity.',
       bibtex: `@inproceedings{setha-aliane-2022-doc2vec,
   title     = {Enhancing Automatic Plagiarism Detection: Using Doc2vec Model},
   author    = {Setha, Imene and Aliane, Hassina},
-  booktitle = {5th International Conference on Advanced Aspects of Software Engineering (ICAASE)},
+  booktitle = {2022 International Conference on Advanced Aspects of Software Engineering (ICAASE)},
+  publisher = {IEEE},
+  pages     = {1--5},
   year      = {2022},
   month     = sep,
   address   = {Constantine, Algeria}
 }`,
-      apa: 'Setha, I., & Aliane, H. (2022). Enhancing Automatic Plagiarism Detection: Using Doc2vec Model. In 5th International Conference on Advanced Aspects of Software Engineering (ICAASE 2022), Constantine, Algeria.'
+      apa: 'Setha, I., & Aliane, H. (2022, September). Enhancing Automatic Plagiarism Detection: Using Doc2vec Model. In 2022 International Conference on Advanced Aspects of Software Engineering (ICAASE) (pp. 1–5). IEEE.'
     },
     {
       id: 'ispa-2022',

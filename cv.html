@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Setha Imene | Research Engineer &amp; PhD Candidate</title>
+  <meta name="description" content="Printable Curriculum Vitae of Setha Imene (Imene Setha), Research Support Engineer at CERIST (DRDSI) and PhD Candidate in Arabic & Multilingual NLP (ISAT).">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238A4552'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='28' fill='%23FAF7F5'%3EIS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF7F5;
+      --surface: #FFFFFF;
+      --tint: #F4E8EA;
+      --tint-soft: #F9F2F0;
+      --ink: #221B1B;
+      --ink-secondary: #5A4D4D;
+      --ink-muted: #7C6E6C;
+      --border: #E8DDD7;
+      --accent: #8A4552;
+      --accent-hover: #713541;
+      --clay: #B3746A;
+      --font-display: 'Newsreader', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-ar: 'IBM Plex Sans Arabic', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      font-size: 14.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .toolbar {
+      max-width: 900px;
+      margin: 1.25rem auto 0;
+      padding: 0 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn:hover { text-decoration: none; border-color: var(--accent); color: var(--accent); }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #FFFFFF;
+    }
+
+    .sheet {
+      max-width: 900px;
+      margin: 1rem auto 2.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 36px rgba(34, 27, 27, 0.06);
+    }
+
+    .cv-header {
+      background: var(--tint);
+      padding: 2.2rem 2.4rem 1.85rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .monogram {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.55rem;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .cv-header h1 {
+      font-family: var(--font-display);
+      font-size: 2.15rem;
+      font-weight: 500;
+      margin: 0;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+
+    .name-ar {
+      font-family: var(--font-ar);
+      font-size: 1.05rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-left: 0.55rem;
+    }
+
+    .cv-role {
+      margin: 0.25rem 0 0;
+      color: var(--ink-secondary);
+      font-size: 0.96rem;
+      font-weight: 500;
+    }
+
+    .cv-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      font-size: 0.82rem;
+      color: var(--ink-secondary);
+      text-align: right;
+    }
+
+    .cv-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.9fr);
+      gap: 0;
+    }
+
+    .col-main {
+      padding: 1.85rem 2rem 2rem 2.4rem;
+      border-right: 1px solid var(--border);
+    }
+
+    .col-side {
+      padding: 1.85rem 2.1rem 2rem 1.75rem;
+      background: var(--tint-soft);
+    }
+
+    section { margin-bottom: 1.65rem; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.8rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p { margin: 0 0 0.55rem; color: var(--ink-secondary); }
+
+    .entry { margin-bottom: 1.05rem; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .entry-date {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--clay);
+      white-space: nowrap;
+    }
+
+    .entry-org {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      font-style: italic;
+      margin: 0.1rem 0 0.3rem;
+    }
+
+    .entry ul, .side-list {
+      margin: 0.25rem 0 0;
+      padding-left: 1.05rem;
+      color: var(--ink-secondary);
+      font-size: 0.84rem;
+    }
+
+    .side-list { padding-left: 0; list-style: none; }
+    .entry li, .side-list li { margin-bottom: 0.28rem; }
+
+    .pub-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .pub-list li {
+      font-size: 0.825rem;
+      color: var(--ink-secondary);
+      padding-left: 0.7rem;
+      border-left: 2px solid var(--border);
+      line-height: 1.48;
+    }
+
+    .pub-list li strong { color: var(--ink); }
+    .pub-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      padding: 0.08rem 0.38rem;
+      border-radius: 3px;
+      background: var(--tint);
+      color: var(--accent);
+      margin-left: 0.25rem;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .chip {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+    }
+
+    .lang-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.83rem;
+      padding: 0.25rem 0;
+      border-bottom: 1px dashed var(--border);
+      color: var(--ink-secondary);
+    }
+    .lang-row:last-child { border-bottom: 0; }
+    .lang-row strong { color: var(--ink); }
+
+    @media (max-width: 720px) {
+      .cv-body { grid-template-columns: 1fr; }
+      .col-main { border-right: 0; border-bottom: 1px solid var(--border); padding: 1.5rem; }
+      .col-side { padding: 1.5rem; }
+      .cv-header { padding: 1.5rem; }
+      .cv-contact { text-align: left; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 10mm; }
+      body { background: #FFFFFF; font-size: 12.2px; }
+      .toolbar { display: none !important; }
+      .sheet {
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        max-width: none;
+      }
+      .cv-header { padding: 1.35rem 1.6rem; }
+      .col-main { padding: 1.25rem 1.4rem 1.25rem 1.6rem; }
+      .col-side { padding: 1.25rem 1.4rem; }
+      section { break-inside: avoid; margin-bottom: 1.15rem; }
+      a { color: var(--ink); }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">← Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header class="cv-header">
+      <div class="header-left">
+        <div class="monogram" aria-hidden="true">IS</div>
+        <div>
+          <h1>Setha Imene <span class="name-ar" dir="rtl">إيمان سطحة</span></h1>
+          <p class="cv-role">Research Support Engineer &amp; PhD Candidate in NLP · CERIST (DRDSI)</p>
+        </div>
+      </div>
+      <div class="cv-contact">
+        <span>Algiers, Algeria</span>
+        <span><a href="mailto:isetha@cerist.dz">isetha@cerist.dz</a> · <a href="mailto:sethaimene1@gmail.com">sethaimene1@gmail.com</a></span>
+        <span>ORCID: <a href="https://orcid.org/0000-0001-7555-5949">0000-0001-7555-5949</a></span>
+        <span>Portfolio: <a href="https://setimi.github.io/">setimi.github.io</a></span>
+      </div>
+    </header>
+
+    <div class="cv-body">
+      <main class="col-main">
+        <section>
+          <h2>Profile</h2>
+          <p>Research Support Engineer at CERIST (Division Recherche et Développement en Sciences de l’Information — DRDSI) and PhD candidate at ISAT specializing in Arabic–French bilingual terminology extraction and alignment, contextualized embeddings, semantic plagiarism detection, and academic web platforms.</p>
+        </section>
+
+        <section>
+          <h2>Experience</h2>
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">Research Support Engineer (Ingénieur d’aide à la recherche)</span>
+              <span class="entry-date">2018 – Present</span>
+            </div>
+            <div class="entry-org">CERIST · DRDSI, NLP &amp; Digital Content Team, Algiers</div>
+            <ul>
+              <li>Arabic/French NLP research, comparable corpus construction, and scientific publication.</li>
+              <li>Application &amp; conference web platform engineering, server restoration, and security.</li>
+              <li>Editorial Secretary (<em>Secrétaire</em>) of the <em>RIST</em> journal (CERIST / ASJP); proofreading &amp; event organization.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">Adjunct Lecturer (Enseignante temporaire)</span>
+              <span class="entry-date">2017 – 2018</span>
+            </div>
+            <div class="entry-org">Université Ben Aknoun, Algiers</div>
+            <ul>
+              <li>Taught Natural Language Processing and Computer Science coursework.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">Content Analyst &amp; Web Developer</span>
+              <span class="entry-date">2016 – 2017</span>
+            </div>
+            <div class="entry-org">CRSTDLA · Center for Arabic Language Development, Algiers</div>
+            <ul>
+              <li>Website development and Arabic NLP content analysis.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Web Platforms &amp; Scientific Events</h2>
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">AIDH 2026 Conference Platform</span>
+              <span class="entry-date">2026</span>
+            </div>
+            <div class="entry-org">aidh.cerist.dz · CERIST, Algiers</div>
+            <ul>
+              <li>Restored and reconnected the conference site and database; enforced HTTPS/SSL and SSH key server hardening.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">Colloque national « Assia Djebar : voix de femmes, mémoire du monde »</span>
+              <span class="entry-date">Apr 2026</span>
+            </div>
+            <div class="entry-org">Université Ibn Khaldoun — Tiaret × CERIST</div>
+            <ul>
+              <li>Organizing committee member (<em>Ingénieure, Cerist-Alger</em>); designed and deployed the responsive colloquium website with embedded INA archival video.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <span class="entry-title">SPLAI 2026 National Conference</span>
+              <span class="entry-date">Apr 2026</span>
+            </div>
+            <div class="entry-org">ENS Bouzaréah × CERIST · Algiers</div>
+            <ul>
+              <li>Co-organizer (program and abstract booklet coordination) and speaker (Session 1).</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Publications &amp; Communications</h2>
+          <ul class="pub-list">
+            <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2026, Apr). <em>Une approche novatrice pour l’extraction terminologique bilingue basée sur le modèle sémantique COALS.</em> Colloque national SPLAI 2026, ENS Bouzaréah × CERIST. <span class="pub-tag">National</span></li>
+            <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2026). <em>A Hybrid Semantic-Driven Bilingual Terminology Extraction Framework for Cross-Lingual Knowledge Discovery.</em> DRDSI / CERIST 2026 Annual Report. <span class="pub-tag">In Progress</span></li>
+            <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2023, Sep). <em>Bilingual Terminology Alignment Using Contextualized Embeddings.</em> ConTeNTS / 16th BUCC Workshop (pp. 1–8), Varna, Bulgaria. ACL Anthology. <span class="pub-tag">ACL</span></li>
+            <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2022, Sep). <em>Enhancing Automatic Plagiarism Detection: Using Doc2vec Model.</em> 5th ICAASE (pp. 1–5), Constantine, Algeria. IEEE / DBLP. <span class="pub-tag">IEEE</span></li>
+            <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2022, Apr). <em>Paragraph Vector Model for Plagiarism Detection.</em> ISPA 2022 (Poster PII.11), Mostaganem, Algeria. <span class="pub-tag">Poster</span></li>
+            <li><strong>Setha, I.</strong>, &amp; Aliane, H. (2022). <em>An Unsupervised Semantic Model for Arabic/French Terminology Extraction.</em> ICETIS 2021 Vol. 2 (pp. 49–59). Springer. <span class="pub-tag">Springer</span></li>
+            <li><strong>Setha, I.</strong>, Aliane, H., &amp; Aliane, A. (2018). <em>A Latent Semantic Analysis LSA Approach for Plagiarism Detection in Arabic Documents.</em> ResearchGate Article. <span class="pub-tag">Article</span></li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="col-side">
+        <section>
+          <h2>Education</h2>
+          <div class="entry">
+            <div class="entry-title">PhD Candidate (Doctorante)</div>
+            <div class="entry-org">Institut Supérieur Arabe de Traduction (ISAT)</div>
+            <div class="entry-date">Since Sep 2016</div>
+          </div>
+          <div class="entry">
+            <div class="entry-title">Master 2, Software Engineering</div>
+            <div class="entry-org">Saad Dahleb Blida University</div>
+            <div class="entry-date">Sep 2016</div>
+          </div>
+          <div class="entry">
+            <div class="entry-title">BSc, Software Engineering</div>
+            <div class="entry-org">Saad Dahleb Blida University</div>
+            <div class="entry-date">Jun 2014</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Training Design (CERIST)</h2>
+          <ul class="side-list">
+            <li><strong>Python Programming</strong> — 5-day introductory curriculum (Spyder, Jupyter, Colab).</li>
+            <li><strong>Machine Learning</strong> — 5-day introductory curriculum (preprocessing, supervised &amp; unsupervised learning).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Technical Skills</h2>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">PyTorch</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Transformers</span>
+            <span class="chip">Sentence-T</span>
+            <span class="chip">ELMo</span>
+            <span class="chip">COALS / LSA</span>
+            <span class="chip">Doc2Vec</span>
+            <span class="chip">WordNet</span>
+            <span class="chip">Web Design</span>
+            <span class="chip">WordPress</span>
+            <span class="chip">Linux / SSH</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Competencies</h2>
+          <ul class="side-list">
+            <li>Bilingual NLP &amp; corpus engineering</li>
+            <li>Content analysis &amp; scientific proofreading</li>
+            <li>Event &amp; project coordination</li>
+            <li>Web security &amp; HTTPS deployment</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Languages</h2>
+          <div class="lang-row"><strong>Arabic</strong><span>Native</span></div>
+          <div class="lang-row"><strong>French</strong><span>Fluent</span></div>
+          <div class="lang-row"><strong>English</strong><span>Proficient</span></div>
+        </section>
+
+        <section>
+          <h2>Academic Profiles</h2>
+          <ul class="side-list" style="font-size:0.79rem">
+            <li><a href="https://scholar.google.com/citations?user=L1bs4WXZVgcC&hl=fr">Google Scholar</a></li>
+            <li><a href="https://www.researchgate.net/profile/Setha-Imene">ResearchGate</a></li>
+            <li><a href="https://aclanthology.org/people/imene-setha/unverified/">ACL Anthology</a></li>
+            <li><a href="https://dblp.org/rec/conf/icaase/SethaA22">DBLP</a></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </article>
+</body>
+</html>
