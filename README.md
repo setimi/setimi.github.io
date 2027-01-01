@@ -3,7 +3,7 @@
 Live site: **https://setimi.github.io/**  
 Printable CV & PDF: **https://setimi.github.io/cv.html** · [`assets/Setha-Imene-CV.pdf`](assets/Setha-Imene-CV.pdf)
 
-Academic portfolio for **Setha Imene (Imene Setha / إيمان سطحة)**, PhD Researcher in Arabic & Multilingual Natural Language Processing at **CERIST (DRDSI)**, Algiers, Algeria.
+Academic portfolio for **Setha Imene (Imene Setha)**, PhD Researcher in Arabic & Multilingual Natural Language Processing at **CERIST (DRDSI)**, Algiers, Algeria.
 
 ## Linked Canonical Software
 

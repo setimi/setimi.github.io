@@ -111,7 +111,7 @@
       type: 'National Conference',
       categories: ['terminology'],
       title: 'Une approche novatrice pour l’extraction terminologique bilingue basée sur le modèle sémantique COALS',
-      authors: [{ name: 'Imene Setha (إيمان سطحة)', me: true }, { name: 'Hassina Aliane' }],
+      authors: [{ name: 'Imene Setha', me: true }, { name: 'Hassina Aliane' }],
       venue: 'Colloque national sur les langues de spécialité à l’ère du numérique et de l’intelligence artificielle (SPLAI 2026), École Normale Supérieure de Bouzaréah × CERIST, Algiers (April 8, 2026 · Session 1)',
       badges: ['SPLAI 2026', 'Term Extraction', 'COALS', 'ENSB × CERIST'],
       link: 'https://www.splai.ensb.dz',
