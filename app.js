@@ -118,13 +118,13 @@
       linkLabel: 'SPLAI Website',
       abstract: 'Presented in Session 1 of the SPLAI 2026 national conference (co-organized by ENS Bouzaréah and CERIST; also cited in English in the DRDSI 2026 annual report as "Automatic Bilingual Terminology Extraction"). Presents an innovative bilingual terminology extraction approach grounded in the COALS (Correlated Occurrence Analogue to Lexical Semantics) semantic model for specialized Arabic–French domains.',
       bibtex: `@inproceedings{setha-aliane-2026-splai,
-  title     = {Une approche novatrice pour l'extraction terminologique bilingue bas{\\'e}e sur le mod{\\`e}le s{\\'e}mantique {COALS}},
+  title     = {Une approche novatrice pour l'extraction terminologique bilingue basée sur le modèle sémantique {COALS}},
   author    = {Setha, Imene and Aliane, Hassina},
-  booktitle = {Colloque national sur les langues de sp{\\'e}cialit{\\'e} {\\`a} l'{\\`e}re du num{\\'e}rique et de l'intelligence artificielle (SPLAI)},
+  booktitle = {Colloque national sur les langues de spécialité à l'ère du numérique et de l'intelligence artificielle (SPLAI)},
   year      = {2026},
   month     = apr,
-  address   = {Bouzar{\\'e}ah, Algiers, Algeria},
-  note      = {ENS Bouzar{\\'e}ah in collaboration with CERIST, Session 1, April 8, 2026}
+  address   = {Bouzaréah, Algiers, Algeria},
+  note      = {ENS Bouzaréah in collaboration with CERIST, Session 1, April 8, 2026}
 }`,
       apa: 'Setha, I., & Aliane, H. (2026, April 8). Une approche novatrice pour l’extraction terminologique bilingue basée sur le modèle sémantique COALS [Automatic Bilingual Terminology Extraction]. Colloque national SPLAI 2026, ENS Bouzaréah × CERIST, Algiers, Algeria.'
     },
