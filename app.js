@@ -143,20 +143,20 @@
       year: '2026',
       type: 'Working Paper',
       categories: ['terminology', 'inprogress'],
-      title: 'A Hybrid Semantic-Driven Bilingual Terminology Extraction Framework for Cross-Lingual Knowledge Discovery',
+      title: 'A Hybrid Distributional–Neural Framework for Bilingual Terminology Extraction',
       authors: [{ name: 'Imene Setha', me: true }, { name: 'Hassina Aliane' }],
-      venue: 'DRDSI / CERIST 2026 Annual Scientific Report · Manuscript in preparation',
-      badges: ['Cross-Lingual', 'Hybrid Framework', 'In Progress'],
-      link: 'https://orcid.org/0000-0001-7555-5949',
-      linkLabel: 'ORCID Profile',
-      abstract: 'Proposes a hybrid semantic-driven framework combining distributional semantics and neural language representations for bilingual terminology extraction and cross-lingual knowledge discovery (listed in the CERIST DRDSI 2026 annual scientific report).',
-      bibtex: `@unpublished{setha-aliane-2026-hybrid,
-  title  = {A Hybrid Semantic-Driven Bilingual Terminology Extraction Framework for Cross-Lingual Knowledge Discovery},
+      venue: 'CERIST / DRDSI · Submitted PhD Manuscript (Arabic–French Cultural Heritage ABTE)',
+      badges: ['NC-COALS', '100% P@10 & P@25', 'MiniLM vs mBERT', 'Working Paper'],
+      link: '#nccoals',
+      linkLabel: 'Try Live Demo',
+      abstract: 'Introduces Nested Contrastive Phrase-COALS (NC-COALS) — extending COALS with unified Arabic orthographic harmonization, contrastive domain prototypes (β=0.55), intra-phrase correlation cohesion (γ=0.35), dual-stream gapped MWE C-value counting, and morphosyntactic gating (0.15 penalty) — achieving 100.0% P@10 and P@25 in both Arabic and French (78.0% P@50 / 75.00% F1@50 AR; 90.0% P@50 / 62.94% F1@50 FR). Pairs monolingual extraction with multilingual Sentence-Transformer MiniLM alignment (57.14% Acc@1, 71.43% Acc@5/10, MRR 0.6458 vs raw mBERT MRR 0.0565).',
+      bibtex: `@unpublished{setha-aliane-2026-nccoals,
+  title  = {A Hybrid Distributional--Neural Framework for Bilingual Terminology Extraction},
   author = {Setha, Imene and Aliane, Hassina},
   year   = {2026},
-  note   = {Manuscript in preparation, CERIST DRDSI 2026 Annual Scientific Report}
+  note   = {CERIST (Research Center on Scientific and Technical Information), Algiers, Algeria. ORCID: 0000-0001-7555-5949}
 }`,
-      apa: 'Setha, I., & Aliane, H. (2026). A Hybrid Semantic-Driven Bilingual Terminology Extraction Framework for Cross-Lingual Knowledge Discovery [Manuscript in preparation]. CERIST / DRDSI.'
+      apa: 'Setha, I., & Aliane, H. (2026). A Hybrid Distributional–Neural Framework for Bilingual Terminology Extraction [Working paper]. CERIST / DRDSI, Algiers, Algeria.'
     },
     {
       id: 'bta-2023',

@@ -14,6 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="nc-coals.css?v=2">
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -29,6 +30,7 @@
       <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
         <a href="#research">Research</a>
         <a href="#works">Works</a>
+        <a href="#nccoals">NC-COALS Lab</a>
         <a href="#benchmarks">Benchmarks</a>
         <a href="#publications">Publications</a>
         <a href="#journey">Experience</a>
@@ -62,8 +64,8 @@
             </p>
 
             <div class="hero-cta">
-              <a href="#publications" class="btn btn-primary">
-                Explore Publications
+              <a href="#nccoals" class="btn btn-primary">
+                Try NC-COALS Live
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </a>
               <a href="cv.html" class="btn btn-secondary">View / Print CV</a>
@@ -347,8 +349,481 @@
       </div>
     </section>
 
+    <!-- NC-COALS Live System & Paper Benchmark Suite -->
+    <section class="section section-alt" id="nccoals">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Live PhD System · ABTE / NC-COALS (2026)</p>
+            <h2 class="section-title">Nested Contrastive Phrase-COALS (NC-COALS)</h2>
+            <p class="section-desc">
+              Interactive client-side implementation of <em>A Hybrid Distributional–Neural Framework for Bilingual Terminology Extraction</em> (Setha &amp; Aliane, CERIST).
+              Test the real NC-COALS algorithm live on Arabic or French text in your browser and explore every verified benchmark from the paper.
+            </p>
+          </div>
+        </div>
+
+        <!-- Headline Verified KPI Strip -->
+        <div class="nc-banner reveal" aria-label="NC-COALS verified highlights">
+          <div class="nc-kpi">
+            <span class="nc-kpi-val">100%</span>
+            <span class="nc-kpi-label">Precision@10 &amp; @25</span>
+            <span class="nc-kpi-sub">Both Arabic &amp; French (NC-COALS Step 4b)</span>
+          </div>
+          <div class="nc-kpi">
+            <span class="nc-kpi-val">75.00%</span>
+            <span class="nc-kpi-label">Arabic Gold F1@50</span>
+            <span class="nc-kpi-sub">78.0% P@50 (up from 17.31% Legacy COALS)</span>
+          </div>
+          <div class="nc-kpi">
+            <span class="nc-kpi-val">90.0%</span>
+            <span class="nc-kpi-label">French Gold P@50</span>
+            <span class="nc-kpi-sub">62.94% F1@50 (45/50 valid heritage terms)</span>
+          </div>
+          <div class="nc-kpi">
+            <span class="nc-kpi-val">0.6458</span>
+            <span class="nc-kpi-label">MiniLM Alignment MRR</span>
+            <span class="nc-kpi-sub">vs. 0.0565 raw mBERT (Core Q=7, p=0.0313)</span>
+          </div>
+        </div>
+
+        <!-- Workspace Tabs -->
+        <div class="nc-mode-tabs reveal" role="tablist" aria-label="NC-COALS workspace views">
+          <button type="button" class="nc-mode-tab active" data-nc-tab="live" role="tab" aria-selected="true">
+            <span class="nc-pill-live" aria-hidden="true"></span>
+            Live Extraction Lab
+          </button>
+          <button type="button" class="nc-mode-tab" data-nc-tab="ablation" role="tab" aria-selected="false">
+            Ablation &amp; Top-15
+          </button>
+          <button type="button" class="nc-mode-tab" data-nc-tab="baselines" role="tab" aria-selected="false">
+            T7 Baselines &amp; T8 Stats
+          </button>
+          <button type="button" class="nc-mode-tab" data-nc-tab="alignment" role="tab" aria-selected="false">
+            T9 MiniLM Alignment
+          </button>
+          <button type="button" class="nc-mode-tab" data-nc-tab="method" role="tab" aria-selected="false">
+            Method &amp; Equations
+          </button>
+        </div>
+
+        <!-- TAB 1: Live Interactive NC-COALS Workbench -->
+        <div class="nc-pane active" data-nc-pane="live">
+          <div class="nc-workbench">
+            <!-- Left Panel: Input & Controls -->
+            <div class="nc-card">
+              <div class="nc-card-head">
+                <div>
+                  <h3>1. Corpus &amp; Pipeline Controls</h3>
+                  <p>Runs the real COALS → Pearson → √ρ⁺ → SVD → NC-COALS math locally in JS</p>
+                </div>
+                <div class="segmented" role="tablist" aria-label="Select input language">
+                  <button type="button" class="active" data-nc-lang="fr" role="tab" aria-selected="true">French</button>
+                  <button type="button" data-nc-lang="ar" role="tab" aria-selected="false">العربية</button>
+                </div>
+              </div>
+
+              <div class="nc-privacy-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span><strong>Private Dataset Protected:</strong> The full Wikipedia heritage corpus and Gold labels remain private. Built-in text is a short illustrative sample — paste your own text or load a local <code>.txt</code> file (processed 100% in your browser, never uploaded).</span>
+              </div>
+
+              <div class="nc-field">
+                <div class="nc-label-row">
+                  <label for="ncCorpusInput">Input Text (one segment / line)</label>
+                  <label class="nc-file-label">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    Load local .txt
+                    <input type="file" id="ncFileUpload" accept=".txt,.md">
+                  </label>
+                </div>
+                <textarea id="ncCorpusInput" class="nc-textarea" spellcheck="false"></textarea>
+              </div>
+
+              <div class="nc-field">
+                <div class="nc-label-row"><span>Pipeline Stage Preset (Compare Step 0a → Step 4b Live)</span></div>
+                <div class="nc-step-bar" role="group" aria-label="Pipeline stage presets">
+                  <button type="button" class="nc-step-btn" data-nc-step="0a">0a Legacy</button>
+                  <button type="button" class="nc-step-btn" data-nc-step="1">1 Orthog.</button>
+                  <button type="button" class="nc-step-btn" data-nc-step="2">2 Contrast.+Aᵢⱼ</button>
+                  <button type="button" class="nc-step-btn" data-nc-step="3">3 +POS Gate</button>
+                  <button type="button" class="nc-step-btn" data-nc-step="4a">4a Phrase-COALS</button>
+                  <button type="button" class="nc-step-btn active" data-nc-step="4b">4b NC-COALS</button>
+                </div>
+              </div>
+
+              <div class="nc-params-grid">
+                <div>
+                  <div class="nc-label-row"><label for="ncPreprocMode">Preprocessing</label></div>
+                  <select id="ncPreprocMode" class="nc-select">
+                    <option value="P0">P0 · Tokenizer only</option>
+                    <option value="P1" selected>P1 · Normalized (paper default)</option>
+                    <option value="P2">P2 · Full stopword strip</option>
+                    <option value="P5">P5 · Selective stopword strip</option>
+                  </select>
+                </div>
+                <div>
+                  <div class="nc-label-row"><label for="ncWindow">Context Window (W)</label></div>
+                  <select id="ncWindow" class="nc-select">
+                    <option value="2" selected>W = 2 (paper optimal)</option>
+                    <option value="4">W = 4 (ramped 4,3,2,1)</option>
+                    <option value="6">W = 6 (broad context)</option>
+                  </select>
+                </div>
+                <div>
+                  <div class="nc-label-row"><label for="ncSvdDim">SVD Dim (D, browser ≤64)</label></div>
+                  <select id="ncSvdDim" class="nc-select">
+                    <option value="16">16D (compact)</option>
+                    <option value="32">32D (Test 2)</option>
+                    <option value="50" selected>50D (FR optimal)</option>
+                    <option value="64">64D (AR browser max / Test 2)</option>
+                  </select>
+                </div>
+                <div>
+                  <div class="nc-label-row"><label for="ncAlpha">COALS Weight (α)</label><span class="nc-label-val" id="ncAlphaVal">0.40</span></div>
+                  <input type="range" id="ncAlpha" class="nc-range" min="0" max="1" step="0.05" value="0.40">
+                </div>
+                <div>
+                  <div class="nc-label-row"><label for="ncBeta">Neg. Prototype (β)</label><span class="nc-label-val" id="ncBetaVal">0.55</span></div>
+                  <input type="range" id="ncBeta" class="nc-range" min="0" max="1.2" step="0.05" value="0.55">
+                </div>
+                <div>
+                  <div class="nc-label-row"><label for="ncGamma">Phrase Cohesion (γ)</label><span class="nc-label-val" id="ncGammaVal">0.35</span></div>
+                  <input type="range" id="ncGamma" class="nc-range" min="0" max="1" step="0.05" value="0.35">
+                </div>
+              </div>
+
+              <div class="nc-toggles">
+                <label class="nc-toggle"><input type="checkbox" id="ncOptUnif" checked> Unified AR orthography (ة→ه, ئ/ؤ)</label>
+                <label class="nc-toggle"><input type="checkbox" id="ncOptContr" checked> Contrastive seeds (S⁺ − β·S⁻)</label>
+                <label class="nc-toggle"><input type="checkbox" id="ncOptCoh" checked> Intra-phrase cohesion (Aᵢⱼ)</label>
+                <label class="nc-toggle"><input type="checkbox" id="ncOptGate" checked> Morphosyntactic gate (0.15)</label>
+                <label class="nc-toggle"><input type="checkbox" id="ncOptDual" checked> Dual-stream gapped MWEs</label>
+                <label class="nc-toggle"><input type="checkbox" id="ncOptCVal" checked> Structural CValue_dual fusion</label>
+              </div>
+
+              <div class="nc-seed-grid">
+                <div>
+                  <div class="nc-label-row"><label for="ncPosSeeds">Positive Domain Seeds (S⁺)</label></div>
+                  <input type="text" id="ncPosSeeds" class="nc-input-sm">
+                </div>
+                <div>
+                  <div class="nc-label-row"><label for="ncNegSeeds">Negative Generic / Metadata Seeds (S⁻)</label></div>
+                  <input type="text" id="ncNegSeeds" class="nc-input-sm">
+                </div>
+              </div>
+
+              <div class="nc-run-row">
+                <button type="button" class="btn btn-primary" id="ncRunBtn">Run NC-COALS</button>
+                <button type="button" class="btn btn-secondary" id="ncExportCsv">Export CSV</button>
+                <span class="nc-status-line" id="ncStatusLine">Ready</span>
+              </div>
+            </div>
+
+            <!-- Right Panel: Ranked Terms & 2D SVD Space -->
+            <div class="nc-card">
+              <div class="nc-card-head">
+                <div>
+                  <h3>2. Extracted &amp; Ranked Terminology</h3>
+                  <p>Live scores combining PhraseCOALS, CValue_dual &amp; Gate_POS</p>
+                </div>
+                <input type="search" id="ncResultFilter" class="term-search" style="max-width:200px" placeholder="Filter output terms..." aria-label="Filter ranked terminology">
+              </div>
+
+              <div class="nc-diag-strip" id="ncDiagStrip"></div>
+
+              <div class="nc-table-wrap">
+                <table class="nc-table">
+                  <thead>
+                    <tr>
+                      <th style="text-align:right">#</th>
+                      <th>Candidate Term</th>
+                      <th style="text-align:right">k</th>
+                      <th style="text-align:right">f_raw/cln</th>
+                      <th style="text-align:right">PhraseC</th>
+                      <th style="text-align:right">Coh.</th>
+                      <th style="text-align:right">CVal</th>
+                      <th style="text-align:center">Gate</th>
+                      <th style="text-align:right">NC-COALS</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ncResultsBody"></tbody>
+                </table>
+              </div>
+
+              <div class="nc-space-panel">
+                <div class="nc-space-head">
+                  <h4>Live 2D SVD Semantic Space</h4>
+                  <div class="nc-space-legend">
+                    <span><i class="nc-dot" style="background:var(--accent)"></i>S⁺ seeds</span>
+                    <span><i class="nc-dot" style="background:#5c6670"></i>S⁻ seeds</span>
+                    <span><i class="nc-dot" style="background:var(--clay)"></i>Domain terms</span>
+                  </div>
+                </div>
+                <div class="nc-canvas-wrap">
+                  <canvas id="ncSpaceCanvas" class="nc-canvas"></canvas>
+                  <div id="ncSpaceTip" class="nc-canvas-tip"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: Ablation & Top-15 Qualitative -->
+        <div class="nc-pane" data-nc-pane="ablation">
+          <div style="display:flex;flex-direction:column;gap:1.35rem">
+            <div class="nc-card">
+              <div class="nc-card-head">
+                <div>
+                  <h3>Step 0a → Step 4b Ablation (Table 13)</h3>
+                  <p>Full Gold Standard inventory (N_pos = 54 AR, 93 FR)</p>
+                </div>
+                <div class="segmented" role="tablist" aria-label="Select ablation language">
+                  <button type="button" class="active" data-ab-lang="ar" role="tab" aria-selected="true">Arabic</button>
+                  <button type="button" data-ab-lang="fr" role="tab" aria-selected="false">French</button>
+                </div>
+              </div>
+              <div class="chart-legend" style="margin-bottom:0.85rem">
+                <span><span class="legend-dot" style="background:var(--accent)"></span>P@10</span>
+                <span><span class="legend-dot" style="background:var(--clay)"></span>P@25</span>
+                <span><span class="legend-dot" style="background:var(--amber)"></span>F1@50</span>
+              </div>
+              <div class="nc-chart-rows" id="ncAblationChart"></div>
+            </div>
+
+            <div class="nc-card">
+              <div class="nc-card-head">
+                <div>
+                  <h3>Top-15 Transformation (Table 14)</h3>
+                  <p>Legacy Standalone COALS (Step 0a) vs. Final NC-COALS (Step 4b)</p>
+                </div>
+              </div>
+              <div class="nc-table-wrap" style="max-height:560px">
+                <table class="nc-table">
+                  <thead>
+                    <tr>
+                      <th style="text-align:right">#</th>
+                      <th>AR Before (2/15 Y)</th>
+                      <th>AR After (15/15 Y)</th>
+                      <th>FR Before (8/15 Y)</th>
+                      <th>FR After (15/15 Y)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ncTop15Body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: T7 Baselines, T8 Stats & Test 2 Sensitivity -->
+        <div class="nc-pane" data-nc-pane="baselines">
+          <div class="nc-two-col">
+            <div class="nc-card">
+              <div class="nc-card-head">
+                <div>
+                  <h3>T7 Controlled Baselines @K=50 (Table 11)</h3>
+                  <p>Common scorable pool (N_pos = 35 AR, 92 FR)</p>
+                </div>
+                <div class="segmented" role="tablist" aria-label="Select T7 language">
+                  <button type="button" class="active" data-t7-lang="fr" role="tab" aria-selected="true">French</button>
+                  <button type="button" data-t7-lang="ar" role="tab" aria-selected="false">Arabic</button>
+                </div>
+              </div>
+              <div class="nc-chart-rows" id="ncT7Chart"></div>
+            </div>
+
+            <div class="nc-card">
+              <div class="nc-card-head">
+                <div>
+                  <h3>T8 Paired Bootstrap &amp; Permutation (Table 12)</h3>
+                  <p>3,000 resamples · 95% CI · Holm step-down adjusted p-values</p>
+                </div>
+              </div>
+              <div class="nc-table-wrap">
+                <table class="nc-table">
+                  <thead>
+                    <tr>
+                      <th>Lang</th>
+                      <th>Comparison</th>
+                      <th style="text-align:right">ΔF1@50</th>
+                      <th style="text-align:right">95% CI</th>
+                      <th style="text-align:right">Holm p</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ncT8Body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="nc-card" style="margin-top:1.35rem">
+            <div class="nc-card-head">
+              <div>
+                <h3>Test 2 Exploratory SVD Dimension Sensitivity (P1 Normalized)</h3>
+                <p>2,500-word cap · W = 4 ramped window · AI-proposed silver development labels (NOT Gold Standard)</p>
+              </div>
+            </div>
+            <div class="nc-table-wrap">
+              <table class="nc-table">
+                <thead>
+                  <tr>
+                    <th>Language</th>
+                    <th style="text-align:right">SVD Dim</th>
+                    <th style="text-align:right">TP@50</th>
+                    <th style="text-align:right">Precision@50</th>
+                    <th style="text-align:right">Pool Recall@50</th>
+                    <th style="text-align:right">Pooled F1@50</th>
+                    <th style="text-align:right">nDCG@50</th>
+                  </tr>
+                </thead>
+                <tbody id="ncTest2Body"></tbody>
+              </table>
+            </div>
+            <div class="nc-caveat">
+              <strong>Diagnostic Note (Test 2 Report, Oct 2026):</strong> These exploratory sensitivity numbers used a smaller fixed 2,500-word vocabulary (scoring 204/420 AR and 242/323 FR candidates) and silver development labels to audit stability across 32D/64D/100D before building the full NC-COALS system and Gold Standard evaluation above.
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: T9 Cross-Lingual Alignment -->
+        <div class="nc-pane" data-nc-pane="alignment">
+          <div class="nc-card" style="margin-bottom:1.35rem">
+            <div class="nc-card-head">
+              <div>
+                <h3>T9 Cross-Lingual Retrieval: mBERT vs. MiniLM (Table 15)</h3>
+                <p>Evaluated in the Arabic → French direction using reconstructed grammatical surface forms</p>
+              </div>
+            </div>
+            <div class="nc-table-wrap">
+              <table class="nc-table">
+                <thead>
+                  <tr>
+                    <th>Query Subset</th>
+                    <th>Encoder Model</th>
+                    <th style="text-align:right">Acc@1</th>
+                    <th style="text-align:right">Acc@5</th>
+                    <th style="text-align:right">Acc@10</th>
+                    <th style="text-align:right">MRR</th>
+                    <th>Note / Significance</th>
+                  </tr>
+                </thead>
+                <tbody id="ncT9Body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="nc-card">
+            <div class="nc-card-head">
+              <div>
+                <h3>Validated Bilingual Heritage Pairs (Table 16 · 55-pair Benchmark)</h3>
+                <p>Representative sample from 48 confirmed Gold Y + 7 hard-negative N pairs</p>
+              </div>
+              <input type="search" id="ncPairSearch" class="term-search" style="max-width:260px" placeholder="Search AR / FR / domain..." aria-label="Filter bilingual pairs">
+            </div>
+            <div class="nc-table-wrap">
+              <table class="nc-table">
+                <thead>
+                  <tr>
+                    <th style="text-align:right">Pair ID</th>
+                    <th>Arabic Gold Term</th>
+                    <th>French Gold Equivalent</th>
+                    <th>Type</th>
+                    <th>Subdomain</th>
+                  </tr>
+                </thead>
+                <tbody id="ncPairsBody"></tbody>
+              </table>
+            </div>
+
+            <div class="nc-discovery-grid">
+              <div class="nc-discovery-card">
+                <div class="nc-discovery-pair">
+                  <span><span class="arabic" dir="rtl">كتب التراث</span> ↔ <em>patrimoine écrit</em></span>
+                  <span class="nc-badge nc-badge-accent">cos = 0.9037</span>
+                </div>
+                <p>Discovered outside the original 23-pair seed reference and subsequently validated as <code>pair-053</code> in the expanded 55-pair Gold Standard (excluded from Q=7/Q=15 retrieval evaluation to prevent circularity).</p>
+              </div>
+              <div class="nc-discovery-card">
+                <div class="nc-discovery-pair">
+                  <span><span class="arabic" dir="rtl">إحياء التراث</span> ↔ <em>préservation du patrimoine</em></span>
+                  <span class="nc-badge nc-badge-amber">cos = 0.8988</span>
+                </div>
+                <p>Highlights semantic nuance: <span class="arabic" dir="rtl">إحياء</span> stresses <em>revitalization</em> while <em>préservation</em> stresses <em>preservation</em> — high cosine similarity is treated as a discovery signal requiring expert validation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: Method, Equations & Parameters -->
+        <div class="nc-pane" data-nc-pane="method">
+          <div class="nc-eq-grid" style="margin-top:0">
+            <div class="nc-eq-card">
+              <h4>1. COALS Pearson Transform</h4>
+              <div class="nc-eq-math">ρᵢⱼ = (T·mᵢⱼ − Rᵢ·Sⱼ) / √[Rᵢ(T−Rᵢ)·Sⱼ(T−Sⱼ)]<br>aᵢⱼ = √max(ρᵢⱼ, 0)</div>
+              <p>Ramped symmetric window ω(δ) = W + 1 − δ. Positive clipping + square-root compression reduces high-frequency dominance.</p>
+            </div>
+            <div class="nc-eq-card">
+              <h4>2. Contrastive Domain Score</h4>
+              <div class="nc-eq-math">s_cCOALS(wᵢ) = eᵢ·c⁺ − β(eᵢ·c⁻)<br>β = 0.55 · E = L2Norm(U_D Σ_D)</div>
+              <p>Pulls candidates toward cultural-heritage seeds (S⁺) while penalizing Wikipedia metadata &amp; definitional verbs (S⁻).</p>
+            </div>
+            <div class="nc-eq-card">
+              <h4>3. PhraseCOALS &amp; Cohesion</h4>
+              <div class="nc-eq-math">Coh(p) = (1/(k−1)) Σ a_{wᵢ, wᵢ₊₁}<br>PhraseCOALS = mean(s) + γ·Coh(p), γ = 0.35</div>
+              <p>Rewards multiword expressions whose consecutive tokens exhibit genuine positive correlation in pre-SVD matrix A.</p>
+            </div>
+            <div class="nc-eq-card">
+              <h4>4. Dual-Stream CValue_dual</h4>
+              <div class="nc-eq-math">f_dual(p) = max(f_raw(p), f_clean(p))<br>log₂(|p|+1)·(f_dual − mean f_dual(Tₚ))</div>
+              <p>Recovers 49 heritage MWEs gapped by internal prepositions (<em>du, de la, على</em>) without erasing grammatical surface forms.</p>
+            </div>
+            <div class="nc-eq-card">
+              <h4>5. Morphosyntactic Gate</h4>
+              <div class="nc-eq-math">Gate_POS(p) ∈ {0.15, 1.0}<br>1.0 = valid nominal / NP · 0.15 = penalty</div>
+              <p>Suppresses portal metadata, conjugated verbs, bare adjectives, and incomplete boundary fragments lacking a nominal head.</p>
+            </div>
+            <div class="nc-eq-card">
+              <h4>6. Final NC-COALS Rank Fusion</h4>
+              <div class="nc-eq-math">Score(p) = Gate_POS(p) × [α·RankPct(PhraseCOALS)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ (1−α)·RankPct(CValue_dual)], α = 0.40</div>
+              <p>Combines 40% semantic termhood + 60% structural unithood using average-tie rank percentiles before POS gating.</p>
+            </div>
+          </div>
+
+          <div class="nc-card" style="margin-top:1.35rem">
+            <div class="nc-card-head">
+              <div>
+                <h3>Language-Specific Optimal Parameters (Table 4 &amp; Table 5)</h3>
+                <p>Corpus: Wiki_Patrimoine · 190,249 AR / 505,233 FR alphabetic tokens · 743 audited candidates · 55 bilingual pairs</p>
+              </div>
+            </div>
+            <div class="nc-table-wrap">
+              <table class="nc-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Arabic (AR)</th>
+                    <th>French (FR)</th>
+                    <th>Empirical Rationale</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Active Vocabulary Cap (V)</td><td class="num">5,000</td><td class="num">10,000</td><td>Avoids sparse unlemmatized AR inflections; FR gains monotonically</td></tr>
+                  <tr><td>Symmetric Context Window (W)</td><td class="num">2</td><td class="num">2</td><td>Captures tight local compounds (AR idafa &amp; FR N+Adj / N+Prep+N)</td></tr>
+                  <tr><td>Truncated SVD Dimension (D)</td><td class="num">100</td><td class="num">50</td><td>Richer AR morphology retained by 100D; FR peaks at 50D</td></tr>
+                  <tr><td>Contrastive / Cohesion / Fusion</td><td class="num" colspan="2">β = 0.55 · γ = 0.35 · α = 0.40</td><td>T7 tuned C-value/COALS baseline used 0.15 / 0.85</td></tr>
+                  <tr><td>Alignment Bi-Encoder</td><td class="num" colspan="2">paraphrase-multilingual-MiniLM-L12-v2</td><td>Compared against bert-base-multilingual-cased (mean pooling)</td></tr>
+                  <tr><td>Statistical Resampling</td><td class="num" colspan="2">3,000 bootstrap &amp; permutation</td><td>Holm step-down adjustment · seed 20261022</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Interactive Benchmark & Term Alignment Explorer -->
-    <section class="section section-alt" id="benchmarks">
+    <section class="section" id="benchmarks">
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -442,7 +917,7 @@
     </section>
 
     <!-- Publications Archive -->
-    <section class="section" id="publications">
+    <section class="section section-alt" id="publications">
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -470,7 +945,7 @@
     </section>
 
     <!-- Experience, Events & Education -->
-    <section class="section section-alt" id="journey">
+    <section class="section" id="journey">
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -561,7 +1036,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="section" id="contact">
+    <section class="section section-alt" id="contact">
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -722,5 +1197,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="app.js?v=5"></script>
+  <script src="nc-coals.js?v=2"></script>
 </body>
 </html>
