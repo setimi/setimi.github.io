@@ -671,7 +671,13 @@
     }
   });
 
-  /* ---------- Contact Form (mailto draft) ---------- */
+  /* ---------- Contact Form (Gmail Web + Mail App + Copy Draft) ---------- */
+  const draftPanel = $('#draftPanel');
+  const draftGmailLink = $('#draftGmailLink');
+  const draftMailtoLink = $('#draftMailtoLink');
+  const draftCopyBtn = $('#draftCopyBtn');
+  let lastDraftText = '';
+
   $('#contactForm').addEventListener('submit', e => {
     e.preventDefault();
     const name = $('#senderName').value.trim();
@@ -682,9 +688,21 @@
       showToast('Please fill in all fields.');
       return;
     }
-    const mailSubject = encodeURIComponent(`[Portfolio] ${subject} — ${name}`);
-    const mailBody = encodeURIComponent(`From: ${name} (${email})\nTopic: ${subject}\n\n${message}`);
-    window.location.href = `mailto:isetha@cerist.dz?subject=${mailSubject}&body=${mailBody}`;
-    showToast('Opening your email client with the prepared draft.');
+    const rawSubject = `[Portfolio] ${subject} — ${name}`;
+    const rawBody = `From: ${name} (${email})\nTopic: ${subject}\n\n${message}`;
+    const mailSubject = encodeURIComponent(rawSubject);
+    const mailBody = encodeURIComponent(rawBody);
+    const to = 'isetha@cerist.dz';
+
+    lastDraftText = `To: ${to}\nSubject: ${rawSubject}\n\n${rawBody}`;
+    draftGmailLink.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}&su=${mailSubject}&body=${mailBody}`;
+    draftMailtoLink.href = `mailto:${to}?subject=${mailSubject}&body=${mailBody}`;
+    draftPanel.hidden = false;
+    draftPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    showToast('Draft ready — choose Gmail, Mail App, or Copy.');
+  });
+
+  draftCopyBtn.addEventListener('click', () => {
+    if (lastDraftText) copyText(lastDraftText, 'Full email draft copied!');
   });
 })();

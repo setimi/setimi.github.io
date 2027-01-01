@@ -1713,6 +1713,59 @@ button {
   }
 }
 
+/* Inline Contact Draft Panel */
+.draft-panel {
+  margin-top: 0.35rem;
+  padding: 1.15rem 1.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.draft-panel[hidden] {
+  display: none;
+}
+
+.draft-panel-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.draft-panel-head strong {
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.draft-hint {
+  font-size: 0.83rem;
+  color: var(--ink-secondary);
+}
+
+.draft-hint code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  background: var(--surface);
+  padding: 0.08rem 0.35rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.draft-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.draft-actions .btn {
+  padding: 0.52rem 1rem;
+  font-size: 0.84rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
