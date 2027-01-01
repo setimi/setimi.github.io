@@ -129,26 +129,6 @@
       apa: 'Setha, I., & Aliane, H. (2026, April 8). Une approche novatrice pour l’extraction terminologique bilingue basée sur le modèle sémantique COALS [Automatic Bilingual Terminology Extraction]. Colloque national SPLAI 2026, ENS Bouzaréah × CERIST, Algiers, Algeria.'
     },
     {
-      id: 'abte-survey-2026',
-      year: '2026',
-      type: 'Survey Manuscript',
-      categories: ['terminology', 'inprogress'],
-      title: 'Automatic Bilingual Terminology Extraction: Evolution Eras',
-      authors: [{ name: 'Imene Setha', me: true }, { name: 'Hassina Aliane' }],
-      venue: 'DRDSI / CERIST 2026 Annual Scientific Report · Survey article (submitted / in progress)',
-      badges: ['Survey', 'Bilingual NLP', 'In Progress'],
-      link: 'https://orcid.org/0000-0001-7555-5949',
-      linkLabel: 'ORCID Profile',
-      abstract: 'Comprehensive survey tracing the evolution of Automatic Bilingual Terminology Extraction (ABTE) across statistical, distributional semantic, neural, and contextualized language model eras (listed in the CERIST DRDSI 2026 annual scientific report).',
-      bibtex: `@unpublished{setha-aliane-2026-evolution,
-  title  = {Automatic Bilingual Terminology Extraction: Evolution Eras},
-  author = {Setha, Imene and Aliane, Hassina},
-  year   = {2026},
-  note   = {Survey manuscript listed in CERIST DRDSI 2026 Annual Scientific Report}
-}`,
-      apa: 'Setha, I., & Aliane, H. (2026). Automatic Bilingual Terminology Extraction: Evolution Eras [Survey manuscript]. CERIST / DRDSI.'
-    },
-    {
       id: 'hybrid-abte-2026',
       year: '2026',
       type: 'Working Paper',
