@@ -9,22 +9,22 @@
   /* ---------- Verified Data ---------- */
   const WORKS = [
     {
-      src: 'assets/work-bta-interface.jpg',
+      src: 'assets/work-bta-interface.jpg?v=2',
       title: 'CERIST Terminology Aligner Workbench',
       desc: 'Illustrative interface mockup based on ConTeNTS/BUCC 2023 (Varna). Supports French → Arabic alignment comparison across mBERT, All-MiniLM-L6, and ELMo+Seq2Seq, plus UMAP cluster preview. Replace assets/work-bta-interface.jpg with your actual screenshot anytime.'
     },
     {
-      src: 'assets/work-coals-explorer.jpg',
+      src: 'assets/work-coals-explorer.jpg?v=2',
       title: 'COALS Semantic Space Explorer',
       desc: 'Illustrative corpus explorer for the 57,500-term Arabic/French Algerian cultural heritage dataset (27,500 Arabic + 30,000 French terms) constructed in Springer ICETIS 2021 (pub. 2022). Replace assets/work-coals-explorer.jpg with your real plots anytime.'
     },
     {
-      src: 'assets/work-plagiarism-ui.jpg',
+      src: 'assets/work-plagiarism-ui.jpg?v=2',
       title: 'Arabic Plagiarism & Similarity Analyzer',
       desc: 'Illustrative side-by-side comparison UI synthesizing Setha Imene’s plagiarism detection lineage: LSA Arabic documents article (2018) and Doc2Vec / Paragraph Vector work (ICAASE & ISPA 2022).'
     },
     {
-      src: 'assets/work-pipeline-arch.jpg',
+      src: 'assets/work-pipeline-arch.jpg?v=2',
       title: 'Cross-Lingual NLP Research Pipeline',
       desc: 'Five-stage system architecture diagram illustrating Wikipedia comparable corpus acquisition, COALS extraction, 200-pair seed dictionary creation, contextualized embeddings (ELMo, mBERT, MiniLM, Seq2Seq), and P/R/F1 evaluation.'
     }
